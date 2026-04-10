@@ -32,52 +32,52 @@ rm_interfaces__msg__GimbalState__init(rm_interfaces__msg__GimbalState * msg)
     return false;
   }
   // pitch
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->pitch, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->pitch, 0)) {
     rm_interfaces__msg__GimbalState__fini(msg);
     return false;
   }
   // yaw
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->yaw, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->yaw, 0)) {
     rm_interfaces__msg__GimbalState__fini(msg);
     return false;
   }
   // roll
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->roll, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->roll, 0)) {
     rm_interfaces__msg__GimbalState__fini(msg);
     return false;
   }
   // image
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->image, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->image, 0)) {
     rm_interfaces__msg__GimbalState__fini(msg);
     return false;
   }
   // fire_right_frist
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->fire_right_frist, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->fire_right_frist, 0)) {
     rm_interfaces__msg__GimbalState__fini(msg);
     return false;
   }
   // fire_left_frist
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->fire_left_frist, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->fire_left_frist, 0)) {
     rm_interfaces__msg__GimbalState__fini(msg);
     return false;
   }
   // fire_up_frist
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->fire_up_frist, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->fire_up_frist, 0)) {
     rm_interfaces__msg__GimbalState__fini(msg);
     return false;
   }
   // fire_right_second
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->fire_right_second, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->fire_right_second, 0)) {
     rm_interfaces__msg__GimbalState__fini(msg);
     return false;
   }
   // fire_left_second
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->fire_left_second, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->fire_left_second, 0)) {
     rm_interfaces__msg__GimbalState__fini(msg);
     return false;
   }
   // fire_up_second
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->fire_up_second, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->fire_up_second, 0)) {
     rm_interfaces__msg__GimbalState__fini(msg);
     return false;
   }
@@ -96,25 +96,25 @@ rm_interfaces__msg__GimbalState__fini(rm_interfaces__msg__GimbalState * msg)
     return;
   }
   // pitch
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->pitch);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->pitch);
   // yaw
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->yaw);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->yaw);
   // roll
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->roll);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->roll);
   // image
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->image);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->image);
   // fire_right_frist
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->fire_right_frist);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->fire_right_frist);
   // fire_left_frist
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->fire_left_frist);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->fire_left_frist);
   // fire_up_frist
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->fire_up_frist);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->fire_up_frist);
   // fire_right_second
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->fire_right_second);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->fire_right_second);
   // fire_left_second
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->fire_left_second);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->fire_left_second);
   // fire_up_second
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->fire_up_second);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->fire_up_second);
   // structure_state
   rosidl_runtime_c__uint8__Sequence__fini(&msg->structure_state);
 }
@@ -126,61 +126,61 @@ rm_interfaces__msg__GimbalState__are_equal(const rm_interfaces__msg__GimbalState
     return false;
   }
   // pitch
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->pitch), &(rhs->pitch)))
   {
     return false;
   }
   // yaw
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->yaw), &(rhs->yaw)))
   {
     return false;
   }
   // roll
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->roll), &(rhs->roll)))
   {
     return false;
   }
   // image
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->image), &(rhs->image)))
   {
     return false;
   }
   // fire_right_frist
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->fire_right_frist), &(rhs->fire_right_frist)))
   {
     return false;
   }
   // fire_left_frist
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->fire_left_frist), &(rhs->fire_left_frist)))
   {
     return false;
   }
   // fire_up_frist
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->fire_up_frist), &(rhs->fire_up_frist)))
   {
     return false;
   }
   // fire_right_second
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->fire_right_second), &(rhs->fire_right_second)))
   {
     return false;
   }
   // fire_left_second
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->fire_left_second), &(rhs->fire_left_second)))
   {
     return false;
   }
   // fire_up_second
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->fire_up_second), &(rhs->fire_up_second)))
   {
     return false;
@@ -203,61 +203,61 @@ rm_interfaces__msg__GimbalState__copy(
     return false;
   }
   // pitch
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->pitch), &(output->pitch)))
   {
     return false;
   }
   // yaw
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->yaw), &(output->yaw)))
   {
     return false;
   }
   // roll
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->roll), &(output->roll)))
   {
     return false;
   }
   // image
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->image), &(output->image)))
   {
     return false;
   }
   // fire_right_frist
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->fire_right_frist), &(output->fire_right_frist)))
   {
     return false;
   }
   // fire_left_frist
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->fire_left_frist), &(output->fire_left_frist)))
   {
     return false;
   }
   // fire_up_frist
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->fire_up_frist), &(output->fire_up_frist)))
   {
     return false;
   }
   // fire_right_second
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->fire_right_second), &(output->fire_right_second)))
   {
     return false;
   }
   // fire_left_second
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->fire_left_second), &(output->fire_left_second)))
   {
     return false;
   }
   // fire_up_second
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->fire_up_second), &(output->fire_up_second)))
   {
     return false;

@@ -66,14 +66,14 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      Py_ssize_t size = view.len / sizeof(uint8_t);
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->pitch), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      Py_ssize_t size = view.len / sizeof(int16_t);
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->pitch), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         PyBuffer_Release(&view);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->pitch.data;
+      int16_t * dest = ros_message->pitch.data;
       rc = PyBuffer_ToContiguous(dest, &view, view.len, 'C');
       if (rc < 0) {
         PyBuffer_Release(&view);
@@ -93,13 +93,13 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->pitch), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->pitch), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         Py_DECREF(seq_field);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->pitch.data;
+      int16_t * dest = ros_message->pitch.data;
       for (Py_ssize_t i = 0; i < size; ++i) {
         PyObject * item = PySequence_Fast_GET_ITEM(seq_field, i);
         if (!item) {
@@ -108,9 +108,8 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
           return false;
         }
         assert(PyLong_Check(item));
-        uint8_t tmp = (uint8_t)PyLong_AsUnsignedLong(item);
-
-        memcpy(&dest[i], &tmp, sizeof(uint8_t));
+        int16_t tmp = (int16_t)PyLong_AsLong(item);
+        memcpy(&dest[i], &tmp, sizeof(int16_t));
       }
       Py_DECREF(seq_field);
     }
@@ -129,14 +128,14 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      Py_ssize_t size = view.len / sizeof(uint8_t);
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->yaw), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      Py_ssize_t size = view.len / sizeof(int16_t);
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->yaw), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         PyBuffer_Release(&view);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->yaw.data;
+      int16_t * dest = ros_message->yaw.data;
       rc = PyBuffer_ToContiguous(dest, &view, view.len, 'C');
       if (rc < 0) {
         PyBuffer_Release(&view);
@@ -156,13 +155,13 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->yaw), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->yaw), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         Py_DECREF(seq_field);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->yaw.data;
+      int16_t * dest = ros_message->yaw.data;
       for (Py_ssize_t i = 0; i < size; ++i) {
         PyObject * item = PySequence_Fast_GET_ITEM(seq_field, i);
         if (!item) {
@@ -171,9 +170,8 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
           return false;
         }
         assert(PyLong_Check(item));
-        uint8_t tmp = (uint8_t)PyLong_AsUnsignedLong(item);
-
-        memcpy(&dest[i], &tmp, sizeof(uint8_t));
+        int16_t tmp = (int16_t)PyLong_AsLong(item);
+        memcpy(&dest[i], &tmp, sizeof(int16_t));
       }
       Py_DECREF(seq_field);
     }
@@ -192,14 +190,14 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      Py_ssize_t size = view.len / sizeof(uint8_t);
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->roll), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      Py_ssize_t size = view.len / sizeof(int16_t);
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->roll), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         PyBuffer_Release(&view);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->roll.data;
+      int16_t * dest = ros_message->roll.data;
       rc = PyBuffer_ToContiguous(dest, &view, view.len, 'C');
       if (rc < 0) {
         PyBuffer_Release(&view);
@@ -219,13 +217,13 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->roll), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->roll), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         Py_DECREF(seq_field);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->roll.data;
+      int16_t * dest = ros_message->roll.data;
       for (Py_ssize_t i = 0; i < size; ++i) {
         PyObject * item = PySequence_Fast_GET_ITEM(seq_field, i);
         if (!item) {
@@ -234,9 +232,8 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
           return false;
         }
         assert(PyLong_Check(item));
-        uint8_t tmp = (uint8_t)PyLong_AsUnsignedLong(item);
-
-        memcpy(&dest[i], &tmp, sizeof(uint8_t));
+        int16_t tmp = (int16_t)PyLong_AsLong(item);
+        memcpy(&dest[i], &tmp, sizeof(int16_t));
       }
       Py_DECREF(seq_field);
     }
@@ -255,14 +252,14 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      Py_ssize_t size = view.len / sizeof(uint8_t);
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->image), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      Py_ssize_t size = view.len / sizeof(int16_t);
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->image), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         PyBuffer_Release(&view);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->image.data;
+      int16_t * dest = ros_message->image.data;
       rc = PyBuffer_ToContiguous(dest, &view, view.len, 'C');
       if (rc < 0) {
         PyBuffer_Release(&view);
@@ -282,13 +279,13 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->image), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->image), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         Py_DECREF(seq_field);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->image.data;
+      int16_t * dest = ros_message->image.data;
       for (Py_ssize_t i = 0; i < size; ++i) {
         PyObject * item = PySequence_Fast_GET_ITEM(seq_field, i);
         if (!item) {
@@ -297,9 +294,8 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
           return false;
         }
         assert(PyLong_Check(item));
-        uint8_t tmp = (uint8_t)PyLong_AsUnsignedLong(item);
-
-        memcpy(&dest[i], &tmp, sizeof(uint8_t));
+        int16_t tmp = (int16_t)PyLong_AsLong(item);
+        memcpy(&dest[i], &tmp, sizeof(int16_t));
       }
       Py_DECREF(seq_field);
     }
@@ -318,14 +314,14 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      Py_ssize_t size = view.len / sizeof(uint8_t);
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->fire_right_frist), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      Py_ssize_t size = view.len / sizeof(int16_t);
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->fire_right_frist), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         PyBuffer_Release(&view);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->fire_right_frist.data;
+      int16_t * dest = ros_message->fire_right_frist.data;
       rc = PyBuffer_ToContiguous(dest, &view, view.len, 'C');
       if (rc < 0) {
         PyBuffer_Release(&view);
@@ -345,13 +341,13 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->fire_right_frist), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->fire_right_frist), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         Py_DECREF(seq_field);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->fire_right_frist.data;
+      int16_t * dest = ros_message->fire_right_frist.data;
       for (Py_ssize_t i = 0; i < size; ++i) {
         PyObject * item = PySequence_Fast_GET_ITEM(seq_field, i);
         if (!item) {
@@ -360,9 +356,8 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
           return false;
         }
         assert(PyLong_Check(item));
-        uint8_t tmp = (uint8_t)PyLong_AsUnsignedLong(item);
-
-        memcpy(&dest[i], &tmp, sizeof(uint8_t));
+        int16_t tmp = (int16_t)PyLong_AsLong(item);
+        memcpy(&dest[i], &tmp, sizeof(int16_t));
       }
       Py_DECREF(seq_field);
     }
@@ -381,14 +376,14 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      Py_ssize_t size = view.len / sizeof(uint8_t);
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->fire_left_frist), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      Py_ssize_t size = view.len / sizeof(int16_t);
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->fire_left_frist), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         PyBuffer_Release(&view);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->fire_left_frist.data;
+      int16_t * dest = ros_message->fire_left_frist.data;
       rc = PyBuffer_ToContiguous(dest, &view, view.len, 'C');
       if (rc < 0) {
         PyBuffer_Release(&view);
@@ -408,13 +403,13 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->fire_left_frist), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->fire_left_frist), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         Py_DECREF(seq_field);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->fire_left_frist.data;
+      int16_t * dest = ros_message->fire_left_frist.data;
       for (Py_ssize_t i = 0; i < size; ++i) {
         PyObject * item = PySequence_Fast_GET_ITEM(seq_field, i);
         if (!item) {
@@ -423,9 +418,8 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
           return false;
         }
         assert(PyLong_Check(item));
-        uint8_t tmp = (uint8_t)PyLong_AsUnsignedLong(item);
-
-        memcpy(&dest[i], &tmp, sizeof(uint8_t));
+        int16_t tmp = (int16_t)PyLong_AsLong(item);
+        memcpy(&dest[i], &tmp, sizeof(int16_t));
       }
       Py_DECREF(seq_field);
     }
@@ -444,14 +438,14 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      Py_ssize_t size = view.len / sizeof(uint8_t);
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->fire_up_frist), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      Py_ssize_t size = view.len / sizeof(int16_t);
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->fire_up_frist), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         PyBuffer_Release(&view);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->fire_up_frist.data;
+      int16_t * dest = ros_message->fire_up_frist.data;
       rc = PyBuffer_ToContiguous(dest, &view, view.len, 'C');
       if (rc < 0) {
         PyBuffer_Release(&view);
@@ -471,13 +465,13 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->fire_up_frist), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->fire_up_frist), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         Py_DECREF(seq_field);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->fire_up_frist.data;
+      int16_t * dest = ros_message->fire_up_frist.data;
       for (Py_ssize_t i = 0; i < size; ++i) {
         PyObject * item = PySequence_Fast_GET_ITEM(seq_field, i);
         if (!item) {
@@ -486,9 +480,8 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
           return false;
         }
         assert(PyLong_Check(item));
-        uint8_t tmp = (uint8_t)PyLong_AsUnsignedLong(item);
-
-        memcpy(&dest[i], &tmp, sizeof(uint8_t));
+        int16_t tmp = (int16_t)PyLong_AsLong(item);
+        memcpy(&dest[i], &tmp, sizeof(int16_t));
       }
       Py_DECREF(seq_field);
     }
@@ -507,14 +500,14 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      Py_ssize_t size = view.len / sizeof(uint8_t);
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->fire_right_second), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      Py_ssize_t size = view.len / sizeof(int16_t);
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->fire_right_second), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         PyBuffer_Release(&view);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->fire_right_second.data;
+      int16_t * dest = ros_message->fire_right_second.data;
       rc = PyBuffer_ToContiguous(dest, &view, view.len, 'C');
       if (rc < 0) {
         PyBuffer_Release(&view);
@@ -534,13 +527,13 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->fire_right_second), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->fire_right_second), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         Py_DECREF(seq_field);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->fire_right_second.data;
+      int16_t * dest = ros_message->fire_right_second.data;
       for (Py_ssize_t i = 0; i < size; ++i) {
         PyObject * item = PySequence_Fast_GET_ITEM(seq_field, i);
         if (!item) {
@@ -549,9 +542,8 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
           return false;
         }
         assert(PyLong_Check(item));
-        uint8_t tmp = (uint8_t)PyLong_AsUnsignedLong(item);
-
-        memcpy(&dest[i], &tmp, sizeof(uint8_t));
+        int16_t tmp = (int16_t)PyLong_AsLong(item);
+        memcpy(&dest[i], &tmp, sizeof(int16_t));
       }
       Py_DECREF(seq_field);
     }
@@ -570,14 +562,14 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      Py_ssize_t size = view.len / sizeof(uint8_t);
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->fire_left_second), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      Py_ssize_t size = view.len / sizeof(int16_t);
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->fire_left_second), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         PyBuffer_Release(&view);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->fire_left_second.data;
+      int16_t * dest = ros_message->fire_left_second.data;
       rc = PyBuffer_ToContiguous(dest, &view, view.len, 'C');
       if (rc < 0) {
         PyBuffer_Release(&view);
@@ -597,13 +589,13 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->fire_left_second), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->fire_left_second), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         Py_DECREF(seq_field);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->fire_left_second.data;
+      int16_t * dest = ros_message->fire_left_second.data;
       for (Py_ssize_t i = 0; i < size; ++i) {
         PyObject * item = PySequence_Fast_GET_ITEM(seq_field, i);
         if (!item) {
@@ -612,9 +604,8 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
           return false;
         }
         assert(PyLong_Check(item));
-        uint8_t tmp = (uint8_t)PyLong_AsUnsignedLong(item);
-
-        memcpy(&dest[i], &tmp, sizeof(uint8_t));
+        int16_t tmp = (int16_t)PyLong_AsLong(item);
+        memcpy(&dest[i], &tmp, sizeof(int16_t));
       }
       Py_DECREF(seq_field);
     }
@@ -633,14 +624,14 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      Py_ssize_t size = view.len / sizeof(uint8_t);
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->fire_up_second), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      Py_ssize_t size = view.len / sizeof(int16_t);
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->fire_up_second), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         PyBuffer_Release(&view);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->fire_up_second.data;
+      int16_t * dest = ros_message->fire_up_second.data;
       rc = PyBuffer_ToContiguous(dest, &view, view.len, 'C');
       if (rc < 0) {
         PyBuffer_Release(&view);
@@ -660,13 +651,13 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
         Py_DECREF(field);
         return false;
       }
-      if (!rosidl_runtime_c__uint8__Sequence__init(&(ros_message->fire_up_second), size)) {
-        PyErr_SetString(PyExc_RuntimeError, "unable to create uint8__Sequence ros_message");
+      if (!rosidl_runtime_c__int16__Sequence__init(&(ros_message->fire_up_second), size)) {
+        PyErr_SetString(PyExc_RuntimeError, "unable to create int16__Sequence ros_message");
         Py_DECREF(seq_field);
         Py_DECREF(field);
         return false;
       }
-      uint8_t * dest = ros_message->fire_up_second.data;
+      int16_t * dest = ros_message->fire_up_second.data;
       for (Py_ssize_t i = 0; i < size; ++i) {
         PyObject * item = PySequence_Fast_GET_ITEM(seq_field, i);
         if (!item) {
@@ -675,9 +666,8 @@ bool rm_interfaces__msg__gimbal_state__convert_from_py(PyObject * _pymsg, void *
           return false;
         }
         assert(PyLong_Check(item));
-        uint8_t tmp = (uint8_t)PyLong_AsUnsignedLong(item);
-
-        memcpy(&dest[i], &tmp, sizeof(uint8_t));
+        int16_t tmp = (int16_t)PyLong_AsLong(item);
+        memcpy(&dest[i], &tmp, sizeof(int16_t));
       }
       Py_DECREF(seq_field);
     }
@@ -782,7 +772,7 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
     assert(itemsize_attr != NULL);
     size_t itemsize = PyLong_AsSize_t(itemsize_attr);
     Py_DECREF(itemsize_attr);
-    if (itemsize != sizeof(uint8_t)) {
+    if (itemsize != sizeof(int16_t)) {
       PyErr_SetString(PyExc_RuntimeError, "itemsize doesn't match expectation");
       Py_DECREF(field);
       return NULL;
@@ -811,8 +801,8 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
       // populating the array.array using the frombytes method
       PyObject * frombytes = PyObject_GetAttrString(field, "frombytes");
       assert(frombytes != NULL);
-      uint8_t * src = &(ros_message->pitch.data[0]);
-      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->pitch.size * sizeof(uint8_t));
+      int16_t * src = &(ros_message->pitch.data[0]);
+      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->pitch.size * sizeof(int16_t));
       assert(data != NULL);
       PyObject * ret = PyObject_CallFunctionObjArgs(frombytes, data, NULL);
       Py_DECREF(data);
@@ -839,7 +829,7 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
     assert(itemsize_attr != NULL);
     size_t itemsize = PyLong_AsSize_t(itemsize_attr);
     Py_DECREF(itemsize_attr);
-    if (itemsize != sizeof(uint8_t)) {
+    if (itemsize != sizeof(int16_t)) {
       PyErr_SetString(PyExc_RuntimeError, "itemsize doesn't match expectation");
       Py_DECREF(field);
       return NULL;
@@ -868,8 +858,8 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
       // populating the array.array using the frombytes method
       PyObject * frombytes = PyObject_GetAttrString(field, "frombytes");
       assert(frombytes != NULL);
-      uint8_t * src = &(ros_message->yaw.data[0]);
-      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->yaw.size * sizeof(uint8_t));
+      int16_t * src = &(ros_message->yaw.data[0]);
+      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->yaw.size * sizeof(int16_t));
       assert(data != NULL);
       PyObject * ret = PyObject_CallFunctionObjArgs(frombytes, data, NULL);
       Py_DECREF(data);
@@ -896,7 +886,7 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
     assert(itemsize_attr != NULL);
     size_t itemsize = PyLong_AsSize_t(itemsize_attr);
     Py_DECREF(itemsize_attr);
-    if (itemsize != sizeof(uint8_t)) {
+    if (itemsize != sizeof(int16_t)) {
       PyErr_SetString(PyExc_RuntimeError, "itemsize doesn't match expectation");
       Py_DECREF(field);
       return NULL;
@@ -925,8 +915,8 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
       // populating the array.array using the frombytes method
       PyObject * frombytes = PyObject_GetAttrString(field, "frombytes");
       assert(frombytes != NULL);
-      uint8_t * src = &(ros_message->roll.data[0]);
-      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->roll.size * sizeof(uint8_t));
+      int16_t * src = &(ros_message->roll.data[0]);
+      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->roll.size * sizeof(int16_t));
       assert(data != NULL);
       PyObject * ret = PyObject_CallFunctionObjArgs(frombytes, data, NULL);
       Py_DECREF(data);
@@ -953,7 +943,7 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
     assert(itemsize_attr != NULL);
     size_t itemsize = PyLong_AsSize_t(itemsize_attr);
     Py_DECREF(itemsize_attr);
-    if (itemsize != sizeof(uint8_t)) {
+    if (itemsize != sizeof(int16_t)) {
       PyErr_SetString(PyExc_RuntimeError, "itemsize doesn't match expectation");
       Py_DECREF(field);
       return NULL;
@@ -982,8 +972,8 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
       // populating the array.array using the frombytes method
       PyObject * frombytes = PyObject_GetAttrString(field, "frombytes");
       assert(frombytes != NULL);
-      uint8_t * src = &(ros_message->image.data[0]);
-      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->image.size * sizeof(uint8_t));
+      int16_t * src = &(ros_message->image.data[0]);
+      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->image.size * sizeof(int16_t));
       assert(data != NULL);
       PyObject * ret = PyObject_CallFunctionObjArgs(frombytes, data, NULL);
       Py_DECREF(data);
@@ -1010,7 +1000,7 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
     assert(itemsize_attr != NULL);
     size_t itemsize = PyLong_AsSize_t(itemsize_attr);
     Py_DECREF(itemsize_attr);
-    if (itemsize != sizeof(uint8_t)) {
+    if (itemsize != sizeof(int16_t)) {
       PyErr_SetString(PyExc_RuntimeError, "itemsize doesn't match expectation");
       Py_DECREF(field);
       return NULL;
@@ -1039,8 +1029,8 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
       // populating the array.array using the frombytes method
       PyObject * frombytes = PyObject_GetAttrString(field, "frombytes");
       assert(frombytes != NULL);
-      uint8_t * src = &(ros_message->fire_right_frist.data[0]);
-      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->fire_right_frist.size * sizeof(uint8_t));
+      int16_t * src = &(ros_message->fire_right_frist.data[0]);
+      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->fire_right_frist.size * sizeof(int16_t));
       assert(data != NULL);
       PyObject * ret = PyObject_CallFunctionObjArgs(frombytes, data, NULL);
       Py_DECREF(data);
@@ -1067,7 +1057,7 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
     assert(itemsize_attr != NULL);
     size_t itemsize = PyLong_AsSize_t(itemsize_attr);
     Py_DECREF(itemsize_attr);
-    if (itemsize != sizeof(uint8_t)) {
+    if (itemsize != sizeof(int16_t)) {
       PyErr_SetString(PyExc_RuntimeError, "itemsize doesn't match expectation");
       Py_DECREF(field);
       return NULL;
@@ -1096,8 +1086,8 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
       // populating the array.array using the frombytes method
       PyObject * frombytes = PyObject_GetAttrString(field, "frombytes");
       assert(frombytes != NULL);
-      uint8_t * src = &(ros_message->fire_left_frist.data[0]);
-      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->fire_left_frist.size * sizeof(uint8_t));
+      int16_t * src = &(ros_message->fire_left_frist.data[0]);
+      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->fire_left_frist.size * sizeof(int16_t));
       assert(data != NULL);
       PyObject * ret = PyObject_CallFunctionObjArgs(frombytes, data, NULL);
       Py_DECREF(data);
@@ -1124,7 +1114,7 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
     assert(itemsize_attr != NULL);
     size_t itemsize = PyLong_AsSize_t(itemsize_attr);
     Py_DECREF(itemsize_attr);
-    if (itemsize != sizeof(uint8_t)) {
+    if (itemsize != sizeof(int16_t)) {
       PyErr_SetString(PyExc_RuntimeError, "itemsize doesn't match expectation");
       Py_DECREF(field);
       return NULL;
@@ -1153,8 +1143,8 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
       // populating the array.array using the frombytes method
       PyObject * frombytes = PyObject_GetAttrString(field, "frombytes");
       assert(frombytes != NULL);
-      uint8_t * src = &(ros_message->fire_up_frist.data[0]);
-      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->fire_up_frist.size * sizeof(uint8_t));
+      int16_t * src = &(ros_message->fire_up_frist.data[0]);
+      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->fire_up_frist.size * sizeof(int16_t));
       assert(data != NULL);
       PyObject * ret = PyObject_CallFunctionObjArgs(frombytes, data, NULL);
       Py_DECREF(data);
@@ -1181,7 +1171,7 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
     assert(itemsize_attr != NULL);
     size_t itemsize = PyLong_AsSize_t(itemsize_attr);
     Py_DECREF(itemsize_attr);
-    if (itemsize != sizeof(uint8_t)) {
+    if (itemsize != sizeof(int16_t)) {
       PyErr_SetString(PyExc_RuntimeError, "itemsize doesn't match expectation");
       Py_DECREF(field);
       return NULL;
@@ -1210,8 +1200,8 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
       // populating the array.array using the frombytes method
       PyObject * frombytes = PyObject_GetAttrString(field, "frombytes");
       assert(frombytes != NULL);
-      uint8_t * src = &(ros_message->fire_right_second.data[0]);
-      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->fire_right_second.size * sizeof(uint8_t));
+      int16_t * src = &(ros_message->fire_right_second.data[0]);
+      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->fire_right_second.size * sizeof(int16_t));
       assert(data != NULL);
       PyObject * ret = PyObject_CallFunctionObjArgs(frombytes, data, NULL);
       Py_DECREF(data);
@@ -1238,7 +1228,7 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
     assert(itemsize_attr != NULL);
     size_t itemsize = PyLong_AsSize_t(itemsize_attr);
     Py_DECREF(itemsize_attr);
-    if (itemsize != sizeof(uint8_t)) {
+    if (itemsize != sizeof(int16_t)) {
       PyErr_SetString(PyExc_RuntimeError, "itemsize doesn't match expectation");
       Py_DECREF(field);
       return NULL;
@@ -1267,8 +1257,8 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
       // populating the array.array using the frombytes method
       PyObject * frombytes = PyObject_GetAttrString(field, "frombytes");
       assert(frombytes != NULL);
-      uint8_t * src = &(ros_message->fire_left_second.data[0]);
-      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->fire_left_second.size * sizeof(uint8_t));
+      int16_t * src = &(ros_message->fire_left_second.data[0]);
+      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->fire_left_second.size * sizeof(int16_t));
       assert(data != NULL);
       PyObject * ret = PyObject_CallFunctionObjArgs(frombytes, data, NULL);
       Py_DECREF(data);
@@ -1295,7 +1285,7 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
     assert(itemsize_attr != NULL);
     size_t itemsize = PyLong_AsSize_t(itemsize_attr);
     Py_DECREF(itemsize_attr);
-    if (itemsize != sizeof(uint8_t)) {
+    if (itemsize != sizeof(int16_t)) {
       PyErr_SetString(PyExc_RuntimeError, "itemsize doesn't match expectation");
       Py_DECREF(field);
       return NULL;
@@ -1324,8 +1314,8 @@ PyObject * rm_interfaces__msg__gimbal_state__convert_to_py(void * raw_ros_messag
       // populating the array.array using the frombytes method
       PyObject * frombytes = PyObject_GetAttrString(field, "frombytes");
       assert(frombytes != NULL);
-      uint8_t * src = &(ros_message->fire_up_second.data[0]);
-      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->fire_up_second.size * sizeof(uint8_t));
+      int16_t * src = &(ros_message->fire_up_second.data[0]);
+      PyObject * data = PyBytes_FromStringAndSize((const char *)src, ros_message->fire_up_second.size * sizeof(int16_t));
       assert(data != NULL);
       PyObject * ret = PyObject_CallFunctionObjArgs(frombytes, data, NULL);
       Py_DECREF(data);

@@ -169,6 +169,78 @@ inline void to_flow_style_yaml(
     out << ", ";
   }
 
+  // member: steer_rd_d
+  {
+    if (msg.steer_rd_d.size() == 0) {
+      out << "steer_rd_d: []";
+    } else {
+      out << "steer_rd_d: [";
+      size_t pending_items = msg.steer_rd_d.size();
+      for (auto item : msg.steer_rd_d) {
+        rosidl_generator_traits::value_to_yaml(item, out);
+        if (--pending_items > 0) {
+          out << ", ";
+        }
+      }
+      out << "]";
+    }
+    out << ", ";
+  }
+
+  // member: steer_rf_d
+  {
+    if (msg.steer_rf_d.size() == 0) {
+      out << "steer_rf_d: []";
+    } else {
+      out << "steer_rf_d: [";
+      size_t pending_items = msg.steer_rf_d.size();
+      for (auto item : msg.steer_rf_d) {
+        rosidl_generator_traits::value_to_yaml(item, out);
+        if (--pending_items > 0) {
+          out << ", ";
+        }
+      }
+      out << "]";
+    }
+    out << ", ";
+  }
+
+  // member: steer_ld_d
+  {
+    if (msg.steer_ld_d.size() == 0) {
+      out << "steer_ld_d: []";
+    } else {
+      out << "steer_ld_d: [";
+      size_t pending_items = msg.steer_ld_d.size();
+      for (auto item : msg.steer_ld_d) {
+        rosidl_generator_traits::value_to_yaml(item, out);
+        if (--pending_items > 0) {
+          out << ", ";
+        }
+      }
+      out << "]";
+    }
+    out << ", ";
+  }
+
+  // member: steer_lf_d
+  {
+    if (msg.steer_lf_d.size() == 0) {
+      out << "steer_lf_d: []";
+    } else {
+      out << "steer_lf_d: [";
+      size_t pending_items = msg.steer_lf_d.size();
+      for (auto item : msg.steer_lf_d) {
+        rosidl_generator_traits::value_to_yaml(item, out);
+        if (--pending_items > 0) {
+          out << ", ";
+        }
+      }
+      out << "]";
+    }
+    out << ", ";
+  }
+
   // member: structure_state
   {
     if (msg.structure_state.size() == 0) {
@@ -342,6 +414,86 @@ inline void to_block_style_yaml(
     } else {
       out << "steer_ld:\n";
       for (auto item : msg.steer_ld) {
+        if (indentation > 0) {
+          out << std::string(indentation, ' ');
+        }
+        out << "- ";
+        rosidl_generator_traits::value_to_yaml(item, out);
+        out << "\n";
+      }
+    }
+  }
+
+  // member: steer_rd_d
+  {
+    if (indentation > 0) {
+      out << std::string(indentation, ' ');
+    }
+    if (msg.steer_rd_d.size() == 0) {
+      out << "steer_rd_d: []\n";
+    } else {
+      out << "steer_rd_d:\n";
+      for (auto item : msg.steer_rd_d) {
+        if (indentation > 0) {
+          out << std::string(indentation, ' ');
+        }
+        out << "- ";
+        rosidl_generator_traits::value_to_yaml(item, out);
+        out << "\n";
+      }
+    }
+  }
+
+  // member: steer_rf_d
+  {
+    if (indentation > 0) {
+      out << std::string(indentation, ' ');
+    }
+    if (msg.steer_rf_d.size() == 0) {
+      out << "steer_rf_d: []\n";
+    } else {
+      out << "steer_rf_d:\n";
+      for (auto item : msg.steer_rf_d) {
+        if (indentation > 0) {
+          out << std::string(indentation, ' ');
+        }
+        out << "- ";
+        rosidl_generator_traits::value_to_yaml(item, out);
+        out << "\n";
+      }
+    }
+  }
+
+  // member: steer_ld_d
+  {
+    if (indentation > 0) {
+      out << std::string(indentation, ' ');
+    }
+    if (msg.steer_ld_d.size() == 0) {
+      out << "steer_ld_d: []\n";
+    } else {
+      out << "steer_ld_d:\n";
+      for (auto item : msg.steer_ld_d) {
+        if (indentation > 0) {
+          out << std::string(indentation, ' ');
+        }
+        out << "- ";
+        rosidl_generator_traits::value_to_yaml(item, out);
+        out << "\n";
+      }
+    }
+  }
+
+  // member: steer_lf_d
+  {
+    if (indentation > 0) {
+      out << std::string(indentation, ' ');
+    }
+    if (msg.steer_lf_d.size() == 0) {
+      out << "steer_lf_d: []\n";
+    } else {
+      out << "steer_lf_d:\n";
+      for (auto item : msg.steer_lf_d) {
         if (indentation > 0) {
           out << std::string(indentation, ' ');
         }

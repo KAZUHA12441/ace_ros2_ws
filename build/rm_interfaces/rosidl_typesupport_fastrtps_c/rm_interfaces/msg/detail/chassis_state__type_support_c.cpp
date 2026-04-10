@@ -34,8 +34,8 @@ extern "C"
 {
 #endif
 
-#include "rosidl_runtime_c/primitives_sequence.h"  // steer_ld, steer_lf, steer_rd, steer_rf, structure_state, wheel_ld, wheel_lf, wheel_rd, wheel_rf
-#include "rosidl_runtime_c/primitives_sequence_functions.h"  // steer_ld, steer_lf, steer_rd, steer_rf, structure_state, wheel_ld, wheel_lf, wheel_rd, wheel_rf
+#include "rosidl_runtime_c/primitives_sequence.h"  // steer_ld, steer_ld_d, steer_lf, steer_lf_d, steer_rd, steer_rd_d, steer_rf, steer_rf_d, structure_state, wheel_ld, wheel_lf, wheel_rd, wheel_rf
+#include "rosidl_runtime_c/primitives_sequence_functions.h"  // steer_ld, steer_ld_d, steer_lf, steer_lf_d, steer_rd, steer_rd_d, steer_rf, steer_rf_d, structure_state, wheel_ld, wheel_lf, wheel_rd, wheel_rf
 
 // forward declare type support functions
 
@@ -115,6 +115,38 @@ static bool _ChassisState__cdr_serialize(
     cdr.serializeArray(array_ptr, size);
   }
 
+  // Field name: steer_rd_d
+  {
+    size_t size = ros_message->steer_rd_d.size;
+    auto array_ptr = ros_message->steer_rd_d.data;
+    cdr << static_cast<uint32_t>(size);
+    cdr.serializeArray(array_ptr, size);
+  }
+
+  // Field name: steer_rf_d
+  {
+    size_t size = ros_message->steer_rf_d.size;
+    auto array_ptr = ros_message->steer_rf_d.data;
+    cdr << static_cast<uint32_t>(size);
+    cdr.serializeArray(array_ptr, size);
+  }
+
+  // Field name: steer_ld_d
+  {
+    size_t size = ros_message->steer_ld_d.size;
+    auto array_ptr = ros_message->steer_ld_d.data;
+    cdr << static_cast<uint32_t>(size);
+    cdr.serializeArray(array_ptr, size);
+  }
+
+  // Field name: steer_lf_d
+  {
+    size_t size = ros_message->steer_lf_d.size;
+    auto array_ptr = ros_message->steer_lf_d.data;
+    cdr << static_cast<uint32_t>(size);
+    cdr.serializeArray(array_ptr, size);
+  }
+
   // Field name: structure_state
   {
     size_t size = ros_message->structure_state.size;
@@ -141,9 +173,9 @@ static bool _ChassisState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->wheel_rd.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->wheel_rd);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->wheel_rd);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->wheel_rd, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->wheel_rd, size)) {
       fprintf(stderr, "failed to create array for field 'wheel_rd'");
       return false;
     }
@@ -157,9 +189,9 @@ static bool _ChassisState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->wheel_rf.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->wheel_rf);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->wheel_rf);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->wheel_rf, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->wheel_rf, size)) {
       fprintf(stderr, "failed to create array for field 'wheel_rf'");
       return false;
     }
@@ -173,9 +205,9 @@ static bool _ChassisState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->wheel_lf.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->wheel_lf);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->wheel_lf);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->wheel_lf, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->wheel_lf, size)) {
       fprintf(stderr, "failed to create array for field 'wheel_lf'");
       return false;
     }
@@ -189,9 +221,9 @@ static bool _ChassisState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->wheel_ld.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->wheel_ld);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->wheel_ld);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->wheel_ld, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->wheel_ld, size)) {
       fprintf(stderr, "failed to create array for field 'wheel_ld'");
       return false;
     }
@@ -205,9 +237,9 @@ static bool _ChassisState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->steer_rd.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->steer_rd);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->steer_rd);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->steer_rd, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->steer_rd, size)) {
       fprintf(stderr, "failed to create array for field 'steer_rd'");
       return false;
     }
@@ -221,9 +253,9 @@ static bool _ChassisState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->steer_rf.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->steer_rf);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->steer_rf);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->steer_rf, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->steer_rf, size)) {
       fprintf(stderr, "failed to create array for field 'steer_rf'");
       return false;
     }
@@ -237,9 +269,9 @@ static bool _ChassisState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->steer_lf.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->steer_lf);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->steer_lf);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->steer_lf, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->steer_lf, size)) {
       fprintf(stderr, "failed to create array for field 'steer_lf'");
       return false;
     }
@@ -253,13 +285,77 @@ static bool _ChassisState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->steer_ld.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->steer_ld);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->steer_ld);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->steer_ld, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->steer_ld, size)) {
       fprintf(stderr, "failed to create array for field 'steer_ld'");
       return false;
     }
     auto array_ptr = ros_message->steer_ld.data;
+    cdr.deserializeArray(array_ptr, size);
+  }
+
+  // Field name: steer_rd_d
+  {
+    uint32_t cdrSize;
+    cdr >> cdrSize;
+    size_t size = static_cast<size_t>(cdrSize);
+    if (ros_message->steer_rd_d.data) {
+      rosidl_runtime_c__float__Sequence__fini(&ros_message->steer_rd_d);
+    }
+    if (!rosidl_runtime_c__float__Sequence__init(&ros_message->steer_rd_d, size)) {
+      fprintf(stderr, "failed to create array for field 'steer_rd_d'");
+      return false;
+    }
+    auto array_ptr = ros_message->steer_rd_d.data;
+    cdr.deserializeArray(array_ptr, size);
+  }
+
+  // Field name: steer_rf_d
+  {
+    uint32_t cdrSize;
+    cdr >> cdrSize;
+    size_t size = static_cast<size_t>(cdrSize);
+    if (ros_message->steer_rf_d.data) {
+      rosidl_runtime_c__float__Sequence__fini(&ros_message->steer_rf_d);
+    }
+    if (!rosidl_runtime_c__float__Sequence__init(&ros_message->steer_rf_d, size)) {
+      fprintf(stderr, "failed to create array for field 'steer_rf_d'");
+      return false;
+    }
+    auto array_ptr = ros_message->steer_rf_d.data;
+    cdr.deserializeArray(array_ptr, size);
+  }
+
+  // Field name: steer_ld_d
+  {
+    uint32_t cdrSize;
+    cdr >> cdrSize;
+    size_t size = static_cast<size_t>(cdrSize);
+    if (ros_message->steer_ld_d.data) {
+      rosidl_runtime_c__float__Sequence__fini(&ros_message->steer_ld_d);
+    }
+    if (!rosidl_runtime_c__float__Sequence__init(&ros_message->steer_ld_d, size)) {
+      fprintf(stderr, "failed to create array for field 'steer_ld_d'");
+      return false;
+    }
+    auto array_ptr = ros_message->steer_ld_d.data;
+    cdr.deserializeArray(array_ptr, size);
+  }
+
+  // Field name: steer_lf_d
+  {
+    uint32_t cdrSize;
+    cdr >> cdrSize;
+    size_t size = static_cast<size_t>(cdrSize);
+    if (ros_message->steer_lf_d.data) {
+      rosidl_runtime_c__float__Sequence__fini(&ros_message->steer_lf_d);
+    }
+    if (!rosidl_runtime_c__float__Sequence__init(&ros_message->steer_lf_d, size)) {
+      fprintf(stderr, "failed to create array for field 'steer_lf_d'");
+      return false;
+    }
+    auto array_ptr = ros_message->steer_lf_d.data;
     cdr.deserializeArray(array_ptr, size);
   }
 
@@ -384,6 +480,50 @@ size_t get_serialized_size_rm_interfaces__msg__ChassisState(
     current_alignment += array_size * item_size +
       eprosima::fastcdr::Cdr::alignment(current_alignment, item_size);
   }
+  // field.name steer_rd_d
+  {
+    size_t array_size = ros_message->steer_rd_d.size;
+    auto array_ptr = ros_message->steer_rd_d.data;
+    current_alignment += padding +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
+    (void)array_ptr;
+    size_t item_size = sizeof(array_ptr[0]);
+    current_alignment += array_size * item_size +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, item_size);
+  }
+  // field.name steer_rf_d
+  {
+    size_t array_size = ros_message->steer_rf_d.size;
+    auto array_ptr = ros_message->steer_rf_d.data;
+    current_alignment += padding +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
+    (void)array_ptr;
+    size_t item_size = sizeof(array_ptr[0]);
+    current_alignment += array_size * item_size +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, item_size);
+  }
+  // field.name steer_ld_d
+  {
+    size_t array_size = ros_message->steer_ld_d.size;
+    auto array_ptr = ros_message->steer_ld_d.data;
+    current_alignment += padding +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
+    (void)array_ptr;
+    size_t item_size = sizeof(array_ptr[0]);
+    current_alignment += array_size * item_size +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, item_size);
+  }
+  // field.name steer_lf_d
+  {
+    size_t array_size = ros_message->steer_lf_d.size;
+    auto array_ptr = ros_message->steer_lf_d.data;
+    current_alignment += padding +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
+    (void)array_ptr;
+    size_t item_size = sizeof(array_ptr[0]);
+    current_alignment += array_size * item_size +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, item_size);
+  }
   // field.name structure_state
   {
     size_t array_size = ros_message->structure_state.size;
@@ -432,8 +572,9 @@ size_t max_serialized_size_rm_interfaces__msg__ChassisState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: wheel_rf
   {
@@ -443,8 +584,9 @@ size_t max_serialized_size_rm_interfaces__msg__ChassisState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: wheel_lf
   {
@@ -454,8 +596,9 @@ size_t max_serialized_size_rm_interfaces__msg__ChassisState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: wheel_ld
   {
@@ -465,8 +608,9 @@ size_t max_serialized_size_rm_interfaces__msg__ChassisState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: steer_rd
   {
@@ -476,8 +620,9 @@ size_t max_serialized_size_rm_interfaces__msg__ChassisState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: steer_rf
   {
@@ -487,8 +632,9 @@ size_t max_serialized_size_rm_interfaces__msg__ChassisState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: steer_lf
   {
@@ -498,8 +644,9 @@ size_t max_serialized_size_rm_interfaces__msg__ChassisState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: steer_ld
   {
@@ -509,8 +656,57 @@ size_t max_serialized_size_rm_interfaces__msg__ChassisState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
+  }
+  // member: steer_rd_d
+  {
+    size_t array_size = 0;
+    full_bounded = false;
+    is_plain = false;
+    current_alignment += padding +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
+
+    last_member_size = array_size * sizeof(uint32_t);
+    current_alignment += array_size * sizeof(uint32_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint32_t));
+  }
+  // member: steer_rf_d
+  {
+    size_t array_size = 0;
+    full_bounded = false;
+    is_plain = false;
+    current_alignment += padding +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
+
+    last_member_size = array_size * sizeof(uint32_t);
+    current_alignment += array_size * sizeof(uint32_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint32_t));
+  }
+  // member: steer_ld_d
+  {
+    size_t array_size = 0;
+    full_bounded = false;
+    is_plain = false;
+    current_alignment += padding +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
+
+    last_member_size = array_size * sizeof(uint32_t);
+    current_alignment += array_size * sizeof(uint32_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint32_t));
+  }
+  // member: steer_lf_d
+  {
+    size_t array_size = 0;
+    full_bounded = false;
+    is_plain = false;
+    current_alignment += padding +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
+
+    last_member_size = array_size * sizeof(uint32_t);
+    current_alignment += array_size * sizeof(uint32_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint32_t));
   }
   // member: structure_state
   {

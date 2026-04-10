@@ -82,30 +82,30 @@ class GimbalState(metaclass=Metaclass_GimbalState):
     ]
 
     _fields_and_field_types = {
-        'pitch': 'sequence<uint8>',
-        'yaw': 'sequence<uint8>',
-        'roll': 'sequence<uint8>',
-        'image': 'sequence<uint8>',
-        'fire_right_frist': 'sequence<uint8>',
-        'fire_left_frist': 'sequence<uint8>',
-        'fire_up_frist': 'sequence<uint8>',
-        'fire_right_second': 'sequence<uint8>',
-        'fire_left_second': 'sequence<uint8>',
-        'fire_up_second': 'sequence<uint8>',
+        'pitch': 'sequence<int16>',
+        'yaw': 'sequence<int16>',
+        'roll': 'sequence<int16>',
+        'image': 'sequence<int16>',
+        'fire_right_frist': 'sequence<int16>',
+        'fire_left_frist': 'sequence<int16>',
+        'fire_up_frist': 'sequence<int16>',
+        'fire_right_second': 'sequence<int16>',
+        'fire_left_second': 'sequence<int16>',
+        'fire_up_second': 'sequence<int16>',
         'structure_state': 'sequence<uint8>',
     }
 
     SLOT_TYPES = (
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
         rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
     )
 
@@ -113,16 +113,16 @@ class GimbalState(metaclass=Metaclass_GimbalState):
         assert all('_' + key in self.__slots__ for key in kwargs.keys()), \
             'Invalid arguments passed to constructor: %s' % \
             ', '.join(sorted(k for k in kwargs.keys() if '_' + k not in self.__slots__))
-        self.pitch = array.array('B', kwargs.get('pitch', []))
-        self.yaw = array.array('B', kwargs.get('yaw', []))
-        self.roll = array.array('B', kwargs.get('roll', []))
-        self.image = array.array('B', kwargs.get('image', []))
-        self.fire_right_frist = array.array('B', kwargs.get('fire_right_frist', []))
-        self.fire_left_frist = array.array('B', kwargs.get('fire_left_frist', []))
-        self.fire_up_frist = array.array('B', kwargs.get('fire_up_frist', []))
-        self.fire_right_second = array.array('B', kwargs.get('fire_right_second', []))
-        self.fire_left_second = array.array('B', kwargs.get('fire_left_second', []))
-        self.fire_up_second = array.array('B', kwargs.get('fire_up_second', []))
+        self.pitch = array.array('h', kwargs.get('pitch', []))
+        self.yaw = array.array('h', kwargs.get('yaw', []))
+        self.roll = array.array('h', kwargs.get('roll', []))
+        self.image = array.array('h', kwargs.get('image', []))
+        self.fire_right_frist = array.array('h', kwargs.get('fire_right_frist', []))
+        self.fire_left_frist = array.array('h', kwargs.get('fire_left_frist', []))
+        self.fire_up_frist = array.array('h', kwargs.get('fire_up_frist', []))
+        self.fire_right_second = array.array('h', kwargs.get('fire_right_second', []))
+        self.fire_left_second = array.array('h', kwargs.get('fire_left_second', []))
+        self.fire_up_second = array.array('h', kwargs.get('fire_up_second', []))
         self.structure_state = array.array('B', kwargs.get('structure_state', []))
 
     def __repr__(self):
@@ -191,8 +191,8 @@ class GimbalState(metaclass=Metaclass_GimbalState):
     @pitch.setter
     def pitch(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'pitch' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'pitch' array.array() must have the type code of 'h'"
             self._pitch = value
             return
         if __debug__:
@@ -207,9 +207,9 @@ class GimbalState(metaclass=Metaclass_GimbalState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'pitch' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._pitch = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'pitch' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._pitch = array.array('h', value)
 
     @builtins.property
     def yaw(self):
@@ -219,8 +219,8 @@ class GimbalState(metaclass=Metaclass_GimbalState):
     @yaw.setter
     def yaw(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'yaw' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'yaw' array.array() must have the type code of 'h'"
             self._yaw = value
             return
         if __debug__:
@@ -235,9 +235,9 @@ class GimbalState(metaclass=Metaclass_GimbalState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'yaw' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._yaw = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'yaw' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._yaw = array.array('h', value)
 
     @builtins.property
     def roll(self):
@@ -247,8 +247,8 @@ class GimbalState(metaclass=Metaclass_GimbalState):
     @roll.setter
     def roll(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'roll' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'roll' array.array() must have the type code of 'h'"
             self._roll = value
             return
         if __debug__:
@@ -263,9 +263,9 @@ class GimbalState(metaclass=Metaclass_GimbalState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'roll' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._roll = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'roll' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._roll = array.array('h', value)
 
     @builtins.property
     def image(self):
@@ -275,8 +275,8 @@ class GimbalState(metaclass=Metaclass_GimbalState):
     @image.setter
     def image(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'image' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'image' array.array() must have the type code of 'h'"
             self._image = value
             return
         if __debug__:
@@ -291,9 +291,9 @@ class GimbalState(metaclass=Metaclass_GimbalState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'image' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._image = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'image' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._image = array.array('h', value)
 
     @builtins.property
     def fire_right_frist(self):
@@ -303,8 +303,8 @@ class GimbalState(metaclass=Metaclass_GimbalState):
     @fire_right_frist.setter
     def fire_right_frist(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'fire_right_frist' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'fire_right_frist' array.array() must have the type code of 'h'"
             self._fire_right_frist = value
             return
         if __debug__:
@@ -319,9 +319,9 @@ class GimbalState(metaclass=Metaclass_GimbalState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'fire_right_frist' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._fire_right_frist = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'fire_right_frist' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._fire_right_frist = array.array('h', value)
 
     @builtins.property
     def fire_left_frist(self):
@@ -331,8 +331,8 @@ class GimbalState(metaclass=Metaclass_GimbalState):
     @fire_left_frist.setter
     def fire_left_frist(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'fire_left_frist' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'fire_left_frist' array.array() must have the type code of 'h'"
             self._fire_left_frist = value
             return
         if __debug__:
@@ -347,9 +347,9 @@ class GimbalState(metaclass=Metaclass_GimbalState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'fire_left_frist' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._fire_left_frist = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'fire_left_frist' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._fire_left_frist = array.array('h', value)
 
     @builtins.property
     def fire_up_frist(self):
@@ -359,8 +359,8 @@ class GimbalState(metaclass=Metaclass_GimbalState):
     @fire_up_frist.setter
     def fire_up_frist(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'fire_up_frist' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'fire_up_frist' array.array() must have the type code of 'h'"
             self._fire_up_frist = value
             return
         if __debug__:
@@ -375,9 +375,9 @@ class GimbalState(metaclass=Metaclass_GimbalState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'fire_up_frist' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._fire_up_frist = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'fire_up_frist' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._fire_up_frist = array.array('h', value)
 
     @builtins.property
     def fire_right_second(self):
@@ -387,8 +387,8 @@ class GimbalState(metaclass=Metaclass_GimbalState):
     @fire_right_second.setter
     def fire_right_second(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'fire_right_second' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'fire_right_second' array.array() must have the type code of 'h'"
             self._fire_right_second = value
             return
         if __debug__:
@@ -403,9 +403,9 @@ class GimbalState(metaclass=Metaclass_GimbalState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'fire_right_second' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._fire_right_second = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'fire_right_second' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._fire_right_second = array.array('h', value)
 
     @builtins.property
     def fire_left_second(self):
@@ -415,8 +415,8 @@ class GimbalState(metaclass=Metaclass_GimbalState):
     @fire_left_second.setter
     def fire_left_second(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'fire_left_second' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'fire_left_second' array.array() must have the type code of 'h'"
             self._fire_left_second = value
             return
         if __debug__:
@@ -431,9 +431,9 @@ class GimbalState(metaclass=Metaclass_GimbalState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'fire_left_second' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._fire_left_second = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'fire_left_second' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._fire_left_second = array.array('h', value)
 
     @builtins.property
     def fire_up_second(self):
@@ -443,8 +443,8 @@ class GimbalState(metaclass=Metaclass_GimbalState):
     @fire_up_second.setter
     def fire_up_second(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'fire_up_second' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'fire_up_second' array.array() must have the type code of 'h'"
             self._fire_up_second = value
             return
         if __debug__:
@@ -459,9 +459,9 @@ class GimbalState(metaclass=Metaclass_GimbalState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'fire_up_second' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._fire_up_second = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'fire_up_second' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._fire_up_second = array.array('h', value)
 
     @builtins.property
     def structure_state(self):

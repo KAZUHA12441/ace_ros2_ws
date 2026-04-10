@@ -33,19 +33,22 @@ extern "C"
 #include "rosidl_runtime_c/primitives_sequence.h"
 
 /// Struct defined in msg/GimbalState in the package rm_interfaces.
+/**
+  * 按位置来分 0：位置 1:速度 2:力矩/电流 (只限dji)
+ */
 typedef struct rm_interfaces__msg__GimbalState
 {
-  rosidl_runtime_c__uint8__Sequence pitch;
-  rosidl_runtime_c__uint8__Sequence yaw;
-  rosidl_runtime_c__uint8__Sequence roll;
-  rosidl_runtime_c__uint8__Sequence image;
+  rosidl_runtime_c__int16__Sequence pitch;
+  rosidl_runtime_c__int16__Sequence yaw;
+  rosidl_runtime_c__int16__Sequence roll;
+  rosidl_runtime_c__int16__Sequence image;
   /// 多级
-  rosidl_runtime_c__uint8__Sequence fire_right_frist;
-  rosidl_runtime_c__uint8__Sequence fire_left_frist;
-  rosidl_runtime_c__uint8__Sequence fire_up_frist;
-  rosidl_runtime_c__uint8__Sequence fire_right_second;
-  rosidl_runtime_c__uint8__Sequence fire_left_second;
-  rosidl_runtime_c__uint8__Sequence fire_up_second;
+  rosidl_runtime_c__int16__Sequence fire_right_frist;
+  rosidl_runtime_c__int16__Sequence fire_left_frist;
+  rosidl_runtime_c__int16__Sequence fire_up_frist;
+  rosidl_runtime_c__int16__Sequence fire_right_second;
+  rosidl_runtime_c__int16__Sequence fire_left_second;
+  rosidl_runtime_c__int16__Sequence fire_up_second;
   rosidl_runtime_c__uint8__Sequence structure_state;
 } rm_interfaces__msg__GimbalState;
 

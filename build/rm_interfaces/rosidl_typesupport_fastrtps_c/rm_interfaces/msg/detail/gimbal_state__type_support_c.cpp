@@ -157,9 +157,9 @@ static bool _GimbalState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->pitch.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->pitch);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->pitch);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->pitch, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->pitch, size)) {
       fprintf(stderr, "failed to create array for field 'pitch'");
       return false;
     }
@@ -173,9 +173,9 @@ static bool _GimbalState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->yaw.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->yaw);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->yaw);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->yaw, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->yaw, size)) {
       fprintf(stderr, "failed to create array for field 'yaw'");
       return false;
     }
@@ -189,9 +189,9 @@ static bool _GimbalState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->roll.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->roll);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->roll);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->roll, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->roll, size)) {
       fprintf(stderr, "failed to create array for field 'roll'");
       return false;
     }
@@ -205,9 +205,9 @@ static bool _GimbalState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->image.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->image);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->image);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->image, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->image, size)) {
       fprintf(stderr, "failed to create array for field 'image'");
       return false;
     }
@@ -221,9 +221,9 @@ static bool _GimbalState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->fire_right_frist.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->fire_right_frist);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->fire_right_frist);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->fire_right_frist, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->fire_right_frist, size)) {
       fprintf(stderr, "failed to create array for field 'fire_right_frist'");
       return false;
     }
@@ -237,9 +237,9 @@ static bool _GimbalState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->fire_left_frist.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->fire_left_frist);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->fire_left_frist);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->fire_left_frist, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->fire_left_frist, size)) {
       fprintf(stderr, "failed to create array for field 'fire_left_frist'");
       return false;
     }
@@ -253,9 +253,9 @@ static bool _GimbalState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->fire_up_frist.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->fire_up_frist);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->fire_up_frist);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->fire_up_frist, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->fire_up_frist, size)) {
       fprintf(stderr, "failed to create array for field 'fire_up_frist'");
       return false;
     }
@@ -269,9 +269,9 @@ static bool _GimbalState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->fire_right_second.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->fire_right_second);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->fire_right_second);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->fire_right_second, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->fire_right_second, size)) {
       fprintf(stderr, "failed to create array for field 'fire_right_second'");
       return false;
     }
@@ -285,9 +285,9 @@ static bool _GimbalState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->fire_left_second.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->fire_left_second);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->fire_left_second);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->fire_left_second, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->fire_left_second, size)) {
       fprintf(stderr, "failed to create array for field 'fire_left_second'");
       return false;
     }
@@ -301,9 +301,9 @@ static bool _GimbalState__cdr_deserialize(
     cdr >> cdrSize;
     size_t size = static_cast<size_t>(cdrSize);
     if (ros_message->fire_up_second.data) {
-      rosidl_runtime_c__uint8__Sequence__fini(&ros_message->fire_up_second);
+      rosidl_runtime_c__int16__Sequence__fini(&ros_message->fire_up_second);
     }
-    if (!rosidl_runtime_c__uint8__Sequence__init(&ros_message->fire_up_second, size)) {
+    if (!rosidl_runtime_c__int16__Sequence__init(&ros_message->fire_up_second, size)) {
       fprintf(stderr, "failed to create array for field 'fire_up_second'");
       return false;
     }
@@ -502,8 +502,9 @@ size_t max_serialized_size_rm_interfaces__msg__GimbalState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: yaw
   {
@@ -513,8 +514,9 @@ size_t max_serialized_size_rm_interfaces__msg__GimbalState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: roll
   {
@@ -524,8 +526,9 @@ size_t max_serialized_size_rm_interfaces__msg__GimbalState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: image
   {
@@ -535,8 +538,9 @@ size_t max_serialized_size_rm_interfaces__msg__GimbalState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: fire_right_frist
   {
@@ -546,8 +550,9 @@ size_t max_serialized_size_rm_interfaces__msg__GimbalState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: fire_left_frist
   {
@@ -557,8 +562,9 @@ size_t max_serialized_size_rm_interfaces__msg__GimbalState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: fire_up_frist
   {
@@ -568,8 +574,9 @@ size_t max_serialized_size_rm_interfaces__msg__GimbalState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: fire_right_second
   {
@@ -579,8 +586,9 @@ size_t max_serialized_size_rm_interfaces__msg__GimbalState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: fire_left_second
   {
@@ -590,8 +598,9 @@ size_t max_serialized_size_rm_interfaces__msg__GimbalState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: fire_up_second
   {
@@ -601,8 +610,9 @@ size_t max_serialized_size_rm_interfaces__msg__GimbalState(
     current_alignment += padding +
       eprosima::fastcdr::Cdr::alignment(current_alignment, padding);
 
-    last_member_size = array_size * sizeof(uint8_t);
-    current_alignment += array_size * sizeof(uint8_t);
+    last_member_size = array_size * sizeof(uint16_t);
+    current_alignment += array_size * sizeof(uint16_t) +
+      eprosima::fastcdr::Cdr::alignment(current_alignment, sizeof(uint16_t));
   }
   // member: structure_state
   {

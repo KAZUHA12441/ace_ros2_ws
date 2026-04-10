@@ -13,10 +13,16 @@
 # Member 'steer_rf'
 # Member 'steer_lf'
 # Member 'steer_ld'
+# Member 'steer_rd_d'
+# Member 'steer_rf_d'
+# Member 'steer_ld_d'
+# Member 'steer_lf_d'
 # Member 'structure_state'
 import array  # noqa: E402, I100
 
 import builtins  # noqa: E402, I100
+
+import math  # noqa: E402, I100
 
 import rosidl_parser.definition  # noqa: E402, I100
 
@@ -74,30 +80,42 @@ class ChassisState(metaclass=Metaclass_ChassisState):
         '_steer_rf',
         '_steer_lf',
         '_steer_ld',
+        '_steer_rd_d',
+        '_steer_rf_d',
+        '_steer_ld_d',
+        '_steer_lf_d',
         '_structure_state',
     ]
 
     _fields_and_field_types = {
-        'wheel_rd': 'sequence<uint8>',
-        'wheel_rf': 'sequence<uint8>',
-        'wheel_lf': 'sequence<uint8>',
-        'wheel_ld': 'sequence<uint8>',
-        'steer_rd': 'sequence<uint8>',
-        'steer_rf': 'sequence<uint8>',
-        'steer_lf': 'sequence<uint8>',
-        'steer_ld': 'sequence<uint8>',
+        'wheel_rd': 'sequence<int16>',
+        'wheel_rf': 'sequence<int16>',
+        'wheel_lf': 'sequence<int16>',
+        'wheel_ld': 'sequence<int16>',
+        'steer_rd': 'sequence<int16>',
+        'steer_rf': 'sequence<int16>',
+        'steer_lf': 'sequence<int16>',
+        'steer_ld': 'sequence<int16>',
+        'steer_rd_d': 'sequence<float>',
+        'steer_rf_d': 'sequence<float>',
+        'steer_ld_d': 'sequence<float>',
+        'steer_lf_d': 'sequence<float>',
         'structure_state': 'sequence<uint8>',
     }
 
     SLOT_TYPES = (
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
-        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('int16')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('float')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('float')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('float')),  # noqa: E501
+        rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('float')),  # noqa: E501
         rosidl_parser.definition.UnboundedSequence(rosidl_parser.definition.BasicType('uint8')),  # noqa: E501
     )
 
@@ -105,14 +123,18 @@ class ChassisState(metaclass=Metaclass_ChassisState):
         assert all('_' + key in self.__slots__ for key in kwargs.keys()), \
             'Invalid arguments passed to constructor: %s' % \
             ', '.join(sorted(k for k in kwargs.keys() if '_' + k not in self.__slots__))
-        self.wheel_rd = array.array('B', kwargs.get('wheel_rd', []))
-        self.wheel_rf = array.array('B', kwargs.get('wheel_rf', []))
-        self.wheel_lf = array.array('B', kwargs.get('wheel_lf', []))
-        self.wheel_ld = array.array('B', kwargs.get('wheel_ld', []))
-        self.steer_rd = array.array('B', kwargs.get('steer_rd', []))
-        self.steer_rf = array.array('B', kwargs.get('steer_rf', []))
-        self.steer_lf = array.array('B', kwargs.get('steer_lf', []))
-        self.steer_ld = array.array('B', kwargs.get('steer_ld', []))
+        self.wheel_rd = array.array('h', kwargs.get('wheel_rd', []))
+        self.wheel_rf = array.array('h', kwargs.get('wheel_rf', []))
+        self.wheel_lf = array.array('h', kwargs.get('wheel_lf', []))
+        self.wheel_ld = array.array('h', kwargs.get('wheel_ld', []))
+        self.steer_rd = array.array('h', kwargs.get('steer_rd', []))
+        self.steer_rf = array.array('h', kwargs.get('steer_rf', []))
+        self.steer_lf = array.array('h', kwargs.get('steer_lf', []))
+        self.steer_ld = array.array('h', kwargs.get('steer_ld', []))
+        self.steer_rd_d = array.array('f', kwargs.get('steer_rd_d', []))
+        self.steer_rf_d = array.array('f', kwargs.get('steer_rf_d', []))
+        self.steer_ld_d = array.array('f', kwargs.get('steer_ld_d', []))
+        self.steer_lf_d = array.array('f', kwargs.get('steer_lf_d', []))
         self.structure_state = array.array('B', kwargs.get('structure_state', []))
 
     def __repr__(self):
@@ -160,6 +182,14 @@ class ChassisState(metaclass=Metaclass_ChassisState):
             return False
         if self.steer_ld != other.steer_ld:
             return False
+        if self.steer_rd_d != other.steer_rd_d:
+            return False
+        if self.steer_rf_d != other.steer_rf_d:
+            return False
+        if self.steer_ld_d != other.steer_ld_d:
+            return False
+        if self.steer_lf_d != other.steer_lf_d:
+            return False
         if self.structure_state != other.structure_state:
             return False
         return True
@@ -177,8 +207,8 @@ class ChassisState(metaclass=Metaclass_ChassisState):
     @wheel_rd.setter
     def wheel_rd(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'wheel_rd' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'wheel_rd' array.array() must have the type code of 'h'"
             self._wheel_rd = value
             return
         if __debug__:
@@ -193,9 +223,9 @@ class ChassisState(metaclass=Metaclass_ChassisState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'wheel_rd' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._wheel_rd = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'wheel_rd' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._wheel_rd = array.array('h', value)
 
     @builtins.property
     def wheel_rf(self):
@@ -205,8 +235,8 @@ class ChassisState(metaclass=Metaclass_ChassisState):
     @wheel_rf.setter
     def wheel_rf(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'wheel_rf' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'wheel_rf' array.array() must have the type code of 'h'"
             self._wheel_rf = value
             return
         if __debug__:
@@ -221,9 +251,9 @@ class ChassisState(metaclass=Metaclass_ChassisState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'wheel_rf' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._wheel_rf = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'wheel_rf' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._wheel_rf = array.array('h', value)
 
     @builtins.property
     def wheel_lf(self):
@@ -233,8 +263,8 @@ class ChassisState(metaclass=Metaclass_ChassisState):
     @wheel_lf.setter
     def wheel_lf(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'wheel_lf' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'wheel_lf' array.array() must have the type code of 'h'"
             self._wheel_lf = value
             return
         if __debug__:
@@ -249,9 +279,9 @@ class ChassisState(metaclass=Metaclass_ChassisState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'wheel_lf' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._wheel_lf = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'wheel_lf' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._wheel_lf = array.array('h', value)
 
     @builtins.property
     def wheel_ld(self):
@@ -261,8 +291,8 @@ class ChassisState(metaclass=Metaclass_ChassisState):
     @wheel_ld.setter
     def wheel_ld(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'wheel_ld' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'wheel_ld' array.array() must have the type code of 'h'"
             self._wheel_ld = value
             return
         if __debug__:
@@ -277,9 +307,9 @@ class ChassisState(metaclass=Metaclass_ChassisState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'wheel_ld' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._wheel_ld = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'wheel_ld' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._wheel_ld = array.array('h', value)
 
     @builtins.property
     def steer_rd(self):
@@ -289,8 +319,8 @@ class ChassisState(metaclass=Metaclass_ChassisState):
     @steer_rd.setter
     def steer_rd(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'steer_rd' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'steer_rd' array.array() must have the type code of 'h'"
             self._steer_rd = value
             return
         if __debug__:
@@ -305,9 +335,9 @@ class ChassisState(metaclass=Metaclass_ChassisState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'steer_rd' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._steer_rd = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'steer_rd' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._steer_rd = array.array('h', value)
 
     @builtins.property
     def steer_rf(self):
@@ -317,8 +347,8 @@ class ChassisState(metaclass=Metaclass_ChassisState):
     @steer_rf.setter
     def steer_rf(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'steer_rf' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'steer_rf' array.array() must have the type code of 'h'"
             self._steer_rf = value
             return
         if __debug__:
@@ -333,9 +363,9 @@ class ChassisState(metaclass=Metaclass_ChassisState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'steer_rf' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._steer_rf = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'steer_rf' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._steer_rf = array.array('h', value)
 
     @builtins.property
     def steer_lf(self):
@@ -345,8 +375,8 @@ class ChassisState(metaclass=Metaclass_ChassisState):
     @steer_lf.setter
     def steer_lf(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'steer_lf' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'steer_lf' array.array() must have the type code of 'h'"
             self._steer_lf = value
             return
         if __debug__:
@@ -361,9 +391,9 @@ class ChassisState(metaclass=Metaclass_ChassisState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'steer_lf' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._steer_lf = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'steer_lf' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._steer_lf = array.array('h', value)
 
     @builtins.property
     def steer_ld(self):
@@ -373,8 +403,8 @@ class ChassisState(metaclass=Metaclass_ChassisState):
     @steer_ld.setter
     def steer_ld(self, value):
         if isinstance(value, array.array):
-            assert value.typecode == 'B', \
-                "The 'steer_ld' array.array() must have the type code of 'B'"
+            assert value.typecode == 'h', \
+                "The 'steer_ld' array.array() must have the type code of 'h'"
             self._steer_ld = value
             return
         if __debug__:
@@ -389,9 +419,121 @@ class ChassisState(metaclass=Metaclass_ChassisState):
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
                  all(isinstance(v, int) for v in value) and
-                 all(val >= 0 and val < 256 for val in value)), \
-                "The 'steer_ld' field must be a set or sequence and each value of type 'int' and each unsigned integer in [0, 255]"
-        self._steer_ld = array.array('B', value)
+                 all(val >= -32768 and val < 32768 for val in value)), \
+                "The 'steer_ld' field must be a set or sequence and each value of type 'int' and each integer in [-32768, 32767]"
+        self._steer_ld = array.array('h', value)
+
+    @builtins.property
+    def steer_rd_d(self):
+        """Message field 'steer_rd_d'."""
+        return self._steer_rd_d
+
+    @steer_rd_d.setter
+    def steer_rd_d(self, value):
+        if isinstance(value, array.array):
+            assert value.typecode == 'f', \
+                "The 'steer_rd_d' array.array() must have the type code of 'f'"
+            self._steer_rd_d = value
+            return
+        if __debug__:
+            from collections.abc import Sequence
+            from collections.abc import Set
+            from collections import UserList
+            from collections import UserString
+            assert \
+                ((isinstance(value, Sequence) or
+                  isinstance(value, Set) or
+                  isinstance(value, UserList)) and
+                 not isinstance(value, str) and
+                 not isinstance(value, UserString) and
+                 all(isinstance(v, float) for v in value) and
+                 all(not (val < -3.402823466e+38 or val > 3.402823466e+38) or math.isinf(val) for val in value)), \
+                "The 'steer_rd_d' field must be a set or sequence and each value of type 'float' and each float in [-340282346600000016151267322115014000640.000000, 340282346600000016151267322115014000640.000000]"
+        self._steer_rd_d = array.array('f', value)
+
+    @builtins.property
+    def steer_rf_d(self):
+        """Message field 'steer_rf_d'."""
+        return self._steer_rf_d
+
+    @steer_rf_d.setter
+    def steer_rf_d(self, value):
+        if isinstance(value, array.array):
+            assert value.typecode == 'f', \
+                "The 'steer_rf_d' array.array() must have the type code of 'f'"
+            self._steer_rf_d = value
+            return
+        if __debug__:
+            from collections.abc import Sequence
+            from collections.abc import Set
+            from collections import UserList
+            from collections import UserString
+            assert \
+                ((isinstance(value, Sequence) or
+                  isinstance(value, Set) or
+                  isinstance(value, UserList)) and
+                 not isinstance(value, str) and
+                 not isinstance(value, UserString) and
+                 all(isinstance(v, float) for v in value) and
+                 all(not (val < -3.402823466e+38 or val > 3.402823466e+38) or math.isinf(val) for val in value)), \
+                "The 'steer_rf_d' field must be a set or sequence and each value of type 'float' and each float in [-340282346600000016151267322115014000640.000000, 340282346600000016151267322115014000640.000000]"
+        self._steer_rf_d = array.array('f', value)
+
+    @builtins.property
+    def steer_ld_d(self):
+        """Message field 'steer_ld_d'."""
+        return self._steer_ld_d
+
+    @steer_ld_d.setter
+    def steer_ld_d(self, value):
+        if isinstance(value, array.array):
+            assert value.typecode == 'f', \
+                "The 'steer_ld_d' array.array() must have the type code of 'f'"
+            self._steer_ld_d = value
+            return
+        if __debug__:
+            from collections.abc import Sequence
+            from collections.abc import Set
+            from collections import UserList
+            from collections import UserString
+            assert \
+                ((isinstance(value, Sequence) or
+                  isinstance(value, Set) or
+                  isinstance(value, UserList)) and
+                 not isinstance(value, str) and
+                 not isinstance(value, UserString) and
+                 all(isinstance(v, float) for v in value) and
+                 all(not (val < -3.402823466e+38 or val > 3.402823466e+38) or math.isinf(val) for val in value)), \
+                "The 'steer_ld_d' field must be a set or sequence and each value of type 'float' and each float in [-340282346600000016151267322115014000640.000000, 340282346600000016151267322115014000640.000000]"
+        self._steer_ld_d = array.array('f', value)
+
+    @builtins.property
+    def steer_lf_d(self):
+        """Message field 'steer_lf_d'."""
+        return self._steer_lf_d
+
+    @steer_lf_d.setter
+    def steer_lf_d(self, value):
+        if isinstance(value, array.array):
+            assert value.typecode == 'f', \
+                "The 'steer_lf_d' array.array() must have the type code of 'f'"
+            self._steer_lf_d = value
+            return
+        if __debug__:
+            from collections.abc import Sequence
+            from collections.abc import Set
+            from collections import UserList
+            from collections import UserString
+            assert \
+                ((isinstance(value, Sequence) or
+                  isinstance(value, Set) or
+                  isinstance(value, UserList)) and
+                 not isinstance(value, str) and
+                 not isinstance(value, UserString) and
+                 all(isinstance(v, float) for v in value) and
+                 all(not (val < -3.402823466e+38 or val > 3.402823466e+38) or math.isinf(val) for val in value)), \
+                "The 'steer_lf_d' field must be a set or sequence and each value of type 'float' and each float in [-340282346600000016151267322115014000640.000000, 340282346600000016151267322115014000640.000000]"
+        self._steer_lf_d = array.array('f', value)
 
     @builtins.property
     def structure_state(self):

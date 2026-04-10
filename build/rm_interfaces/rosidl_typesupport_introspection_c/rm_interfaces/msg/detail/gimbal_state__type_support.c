@@ -48,551 +48,551 @@ void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__Gimbal
 size_t rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__size_function__GimbalState__pitch(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__pitch(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__pitch(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__fetch_function__GimbalState__pitch(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__pitch(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__assign_function__GimbalState__pitch(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__pitch(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__resize_function__GimbalState__pitch(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__size_function__GimbalState__yaw(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__yaw(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__yaw(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__fetch_function__GimbalState__yaw(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__yaw(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__assign_function__GimbalState__yaw(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__yaw(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__resize_function__GimbalState__yaw(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__size_function__GimbalState__roll(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__roll(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__roll(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__fetch_function__GimbalState__roll(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__roll(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__assign_function__GimbalState__roll(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__roll(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__resize_function__GimbalState__roll(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__size_function__GimbalState__image(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__image(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__image(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__fetch_function__GimbalState__image(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__image(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__assign_function__GimbalState__image(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__image(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__resize_function__GimbalState__image(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__size_function__GimbalState__fire_right_frist(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__fire_right_frist(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__fire_right_frist(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__fetch_function__GimbalState__fire_right_frist(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__fire_right_frist(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__assign_function__GimbalState__fire_right_frist(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__fire_right_frist(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__resize_function__GimbalState__fire_right_frist(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__size_function__GimbalState__fire_left_frist(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__fire_left_frist(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__fire_left_frist(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__fetch_function__GimbalState__fire_left_frist(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__fire_left_frist(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__assign_function__GimbalState__fire_left_frist(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__fire_left_frist(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__resize_function__GimbalState__fire_left_frist(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__size_function__GimbalState__fire_up_frist(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__fire_up_frist(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__fire_up_frist(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__fetch_function__GimbalState__fire_up_frist(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__fire_up_frist(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__assign_function__GimbalState__fire_up_frist(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__fire_up_frist(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__resize_function__GimbalState__fire_up_frist(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__size_function__GimbalState__fire_right_second(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__fire_right_second(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__fire_right_second(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__fetch_function__GimbalState__fire_right_second(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__fire_right_second(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__assign_function__GimbalState__fire_right_second(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__fire_right_second(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__resize_function__GimbalState__fire_right_second(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__size_function__GimbalState__fire_left_second(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__fire_left_second(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__fire_left_second(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__fetch_function__GimbalState__fire_left_second(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__fire_left_second(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__assign_function__GimbalState__fire_left_second(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__fire_left_second(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__resize_function__GimbalState__fire_left_second(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__size_function__GimbalState__fire_up_second(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__fire_up_second(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__fire_up_second(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__fetch_function__GimbalState__fire_up_second(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_const_function__GimbalState__fire_up_second(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__assign_function__GimbalState__fire_up_second(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__get_function__GimbalState__fire_up_second(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__resize_function__GimbalState__fire_up_second(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__size_function__GimbalState__structure_state(
@@ -653,7 +653,7 @@ bool rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__resize
 static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__GimbalState__rosidl_typesupport_introspection_c__GimbalState_message_member_array[11] = {
   {
     "pitch",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -670,7 +670,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Gim
   },
   {
     "yaw",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -687,7 +687,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Gim
   },
   {
     "roll",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -704,7 +704,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Gim
   },
   {
     "image",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -721,7 +721,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Gim
   },
   {
     "fire_right_frist",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -738,7 +738,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Gim
   },
   {
     "fire_left_frist",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -755,7 +755,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Gim
   },
   {
     "fire_up_frist",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -772,7 +772,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Gim
   },
   {
     "fire_right_second",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -789,7 +789,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Gim
   },
   {
     "fire_left_second",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -806,7 +806,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Gim
   },
   {
     "fire_up_second",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array

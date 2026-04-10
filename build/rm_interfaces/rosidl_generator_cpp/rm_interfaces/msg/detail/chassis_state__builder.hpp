@@ -37,16 +37,80 @@ private:
   ::rm_interfaces::msg::ChassisState msg_;
 };
 
+class Init_ChassisState_steer_lf_d
+{
+public:
+  explicit Init_ChassisState_steer_lf_d(::rm_interfaces::msg::ChassisState & msg)
+  : msg_(msg)
+  {}
+  Init_ChassisState_structure_state steer_lf_d(::rm_interfaces::msg::ChassisState::_steer_lf_d_type arg)
+  {
+    msg_.steer_lf_d = std::move(arg);
+    return Init_ChassisState_structure_state(msg_);
+  }
+
+private:
+  ::rm_interfaces::msg::ChassisState msg_;
+};
+
+class Init_ChassisState_steer_ld_d
+{
+public:
+  explicit Init_ChassisState_steer_ld_d(::rm_interfaces::msg::ChassisState & msg)
+  : msg_(msg)
+  {}
+  Init_ChassisState_steer_lf_d steer_ld_d(::rm_interfaces::msg::ChassisState::_steer_ld_d_type arg)
+  {
+    msg_.steer_ld_d = std::move(arg);
+    return Init_ChassisState_steer_lf_d(msg_);
+  }
+
+private:
+  ::rm_interfaces::msg::ChassisState msg_;
+};
+
+class Init_ChassisState_steer_rf_d
+{
+public:
+  explicit Init_ChassisState_steer_rf_d(::rm_interfaces::msg::ChassisState & msg)
+  : msg_(msg)
+  {}
+  Init_ChassisState_steer_ld_d steer_rf_d(::rm_interfaces::msg::ChassisState::_steer_rf_d_type arg)
+  {
+    msg_.steer_rf_d = std::move(arg);
+    return Init_ChassisState_steer_ld_d(msg_);
+  }
+
+private:
+  ::rm_interfaces::msg::ChassisState msg_;
+};
+
+class Init_ChassisState_steer_rd_d
+{
+public:
+  explicit Init_ChassisState_steer_rd_d(::rm_interfaces::msg::ChassisState & msg)
+  : msg_(msg)
+  {}
+  Init_ChassisState_steer_rf_d steer_rd_d(::rm_interfaces::msg::ChassisState::_steer_rd_d_type arg)
+  {
+    msg_.steer_rd_d = std::move(arg);
+    return Init_ChassisState_steer_rf_d(msg_);
+  }
+
+private:
+  ::rm_interfaces::msg::ChassisState msg_;
+};
+
 class Init_ChassisState_steer_ld
 {
 public:
   explicit Init_ChassisState_steer_ld(::rm_interfaces::msg::ChassisState & msg)
   : msg_(msg)
   {}
-  Init_ChassisState_structure_state steer_ld(::rm_interfaces::msg::ChassisState::_steer_ld_type arg)
+  Init_ChassisState_steer_rd_d steer_ld(::rm_interfaces::msg::ChassisState::_steer_ld_type arg)
   {
     msg_.steer_ld = std::move(arg);
-    return Init_ChassisState_structure_state(msg_);
+    return Init_ChassisState_steer_rd_d(msg_);
   }
 
 private:

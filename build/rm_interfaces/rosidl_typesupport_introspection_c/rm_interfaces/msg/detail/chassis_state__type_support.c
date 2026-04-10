@@ -21,6 +21,10 @@
 // Member `steer_rf`
 // Member `steer_lf`
 // Member `steer_ld`
+// Member `steer_rd_d`
+// Member `steer_rf_d`
+// Member `steer_ld_d`
+// Member `steer_lf_d`
 // Member `structure_state`
 #include "rosidl_runtime_c/primitives_sequence_functions.h"
 
@@ -46,441 +50,661 @@ void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__Chass
 size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__wheel_rd(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__wheel_rd(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__wheel_rd(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__wheel_rd(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__wheel_rd(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__wheel_rd(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__wheel_rd(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__wheel_rd(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__wheel_rf(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__wheel_rf(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__wheel_rf(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__wheel_rf(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__wheel_rf(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__wheel_rf(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__wheel_rf(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__wheel_rf(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__wheel_lf(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__wheel_lf(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__wheel_lf(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__wheel_lf(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__wheel_lf(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__wheel_lf(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__wheel_lf(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__wheel_lf(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__wheel_ld(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__wheel_ld(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__wheel_ld(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__wheel_ld(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__wheel_ld(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__wheel_ld(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__wheel_ld(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__wheel_ld(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__steer_rd(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_rd(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_rd(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_rd(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_rd(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_rd(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_rd(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_rd(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__steer_rf(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_rf(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_rf(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_rf(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_rf(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_rf(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_rf(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_rf(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__steer_lf(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_lf(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_lf(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_lf(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_lf(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_lf(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_lf(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_lf(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__steer_ld(
   const void * untyped_member)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return member->size;
 }
 
 const void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_ld(
   const void * untyped_member, size_t index)
 {
-  const rosidl_runtime_c__uint8__Sequence * member =
-    (const rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  const rosidl_runtime_c__int16__Sequence * member =
+    (const rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_ld(
   void * untyped_member, size_t index)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
   return &member->data[index];
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_ld(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const uint8_t * item =
-    ((const uint8_t *)
+  const int16_t * item =
+    ((const int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_ld(untyped_member, index));
-  uint8_t * value =
-    (uint8_t *)(untyped_value);
+  int16_t * value =
+    (int16_t *)(untyped_value);
   *value = *item;
 }
 
 void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_ld(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  uint8_t * item =
-    ((uint8_t *)
+  int16_t * item =
+    ((int16_t *)
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_ld(untyped_member, index));
-  const uint8_t * value =
-    (const uint8_t *)(untyped_value);
+  const int16_t * value =
+    (const int16_t *)(untyped_value);
   *item = *value;
 }
 
 bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_ld(
   void * untyped_member, size_t size)
 {
-  rosidl_runtime_c__uint8__Sequence * member =
-    (rosidl_runtime_c__uint8__Sequence *)(untyped_member);
-  rosidl_runtime_c__uint8__Sequence__fini(member);
-  return rosidl_runtime_c__uint8__Sequence__init(member, size);
+  rosidl_runtime_c__int16__Sequence * member =
+    (rosidl_runtime_c__int16__Sequence *)(untyped_member);
+  rosidl_runtime_c__int16__Sequence__fini(member);
+  return rosidl_runtime_c__int16__Sequence__init(member, size);
+}
+
+size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__steer_rd_d(
+  const void * untyped_member)
+{
+  const rosidl_runtime_c__float__Sequence * member =
+    (const rosidl_runtime_c__float__Sequence *)(untyped_member);
+  return member->size;
+}
+
+const void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_rd_d(
+  const void * untyped_member, size_t index)
+{
+  const rosidl_runtime_c__float__Sequence * member =
+    (const rosidl_runtime_c__float__Sequence *)(untyped_member);
+  return &member->data[index];
+}
+
+void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_rd_d(
+  void * untyped_member, size_t index)
+{
+  rosidl_runtime_c__float__Sequence * member =
+    (rosidl_runtime_c__float__Sequence *)(untyped_member);
+  return &member->data[index];
+}
+
+void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_rd_d(
+  const void * untyped_member, size_t index, void * untyped_value)
+{
+  const float * item =
+    ((const float *)
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_rd_d(untyped_member, index));
+  float * value =
+    (float *)(untyped_value);
+  *value = *item;
+}
+
+void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_rd_d(
+  void * untyped_member, size_t index, const void * untyped_value)
+{
+  float * item =
+    ((float *)
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_rd_d(untyped_member, index));
+  const float * value =
+    (const float *)(untyped_value);
+  *item = *value;
+}
+
+bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_rd_d(
+  void * untyped_member, size_t size)
+{
+  rosidl_runtime_c__float__Sequence * member =
+    (rosidl_runtime_c__float__Sequence *)(untyped_member);
+  rosidl_runtime_c__float__Sequence__fini(member);
+  return rosidl_runtime_c__float__Sequence__init(member, size);
+}
+
+size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__steer_rf_d(
+  const void * untyped_member)
+{
+  const rosidl_runtime_c__float__Sequence * member =
+    (const rosidl_runtime_c__float__Sequence *)(untyped_member);
+  return member->size;
+}
+
+const void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_rf_d(
+  const void * untyped_member, size_t index)
+{
+  const rosidl_runtime_c__float__Sequence * member =
+    (const rosidl_runtime_c__float__Sequence *)(untyped_member);
+  return &member->data[index];
+}
+
+void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_rf_d(
+  void * untyped_member, size_t index)
+{
+  rosidl_runtime_c__float__Sequence * member =
+    (rosidl_runtime_c__float__Sequence *)(untyped_member);
+  return &member->data[index];
+}
+
+void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_rf_d(
+  const void * untyped_member, size_t index, void * untyped_value)
+{
+  const float * item =
+    ((const float *)
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_rf_d(untyped_member, index));
+  float * value =
+    (float *)(untyped_value);
+  *value = *item;
+}
+
+void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_rf_d(
+  void * untyped_member, size_t index, const void * untyped_value)
+{
+  float * item =
+    ((float *)
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_rf_d(untyped_member, index));
+  const float * value =
+    (const float *)(untyped_value);
+  *item = *value;
+}
+
+bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_rf_d(
+  void * untyped_member, size_t size)
+{
+  rosidl_runtime_c__float__Sequence * member =
+    (rosidl_runtime_c__float__Sequence *)(untyped_member);
+  rosidl_runtime_c__float__Sequence__fini(member);
+  return rosidl_runtime_c__float__Sequence__init(member, size);
+}
+
+size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__steer_ld_d(
+  const void * untyped_member)
+{
+  const rosidl_runtime_c__float__Sequence * member =
+    (const rosidl_runtime_c__float__Sequence *)(untyped_member);
+  return member->size;
+}
+
+const void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_ld_d(
+  const void * untyped_member, size_t index)
+{
+  const rosidl_runtime_c__float__Sequence * member =
+    (const rosidl_runtime_c__float__Sequence *)(untyped_member);
+  return &member->data[index];
+}
+
+void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_ld_d(
+  void * untyped_member, size_t index)
+{
+  rosidl_runtime_c__float__Sequence * member =
+    (rosidl_runtime_c__float__Sequence *)(untyped_member);
+  return &member->data[index];
+}
+
+void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_ld_d(
+  const void * untyped_member, size_t index, void * untyped_value)
+{
+  const float * item =
+    ((const float *)
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_ld_d(untyped_member, index));
+  float * value =
+    (float *)(untyped_value);
+  *value = *item;
+}
+
+void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_ld_d(
+  void * untyped_member, size_t index, const void * untyped_value)
+{
+  float * item =
+    ((float *)
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_ld_d(untyped_member, index));
+  const float * value =
+    (const float *)(untyped_value);
+  *item = *value;
+}
+
+bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_ld_d(
+  void * untyped_member, size_t size)
+{
+  rosidl_runtime_c__float__Sequence * member =
+    (rosidl_runtime_c__float__Sequence *)(untyped_member);
+  rosidl_runtime_c__float__Sequence__fini(member);
+  return rosidl_runtime_c__float__Sequence__init(member, size);
+}
+
+size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__steer_lf_d(
+  const void * untyped_member)
+{
+  const rosidl_runtime_c__float__Sequence * member =
+    (const rosidl_runtime_c__float__Sequence *)(untyped_member);
+  return member->size;
+}
+
+const void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_lf_d(
+  const void * untyped_member, size_t index)
+{
+  const rosidl_runtime_c__float__Sequence * member =
+    (const rosidl_runtime_c__float__Sequence *)(untyped_member);
+  return &member->data[index];
+}
+
+void * rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_lf_d(
+  void * untyped_member, size_t index)
+{
+  rosidl_runtime_c__float__Sequence * member =
+    (rosidl_runtime_c__float__Sequence *)(untyped_member);
+  return &member->data[index];
+}
+
+void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_lf_d(
+  const void * untyped_member, size_t index, void * untyped_value)
+{
+  const float * item =
+    ((const float *)
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_lf_d(untyped_member, index));
+  float * value =
+    (float *)(untyped_value);
+  *value = *item;
+}
+
+void rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_lf_d(
+  void * untyped_member, size_t index, const void * untyped_value)
+{
+  float * item =
+    ((float *)
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_lf_d(untyped_member, index));
+  const float * value =
+    (const float *)(untyped_value);
+  *item = *value;
+}
+
+bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_lf_d(
+  void * untyped_member, size_t size)
+{
+  rosidl_runtime_c__float__Sequence * member =
+    (rosidl_runtime_c__float__Sequence *)(untyped_member);
+  rosidl_runtime_c__float__Sequence__fini(member);
+  return rosidl_runtime_c__float__Sequence__init(member, size);
 }
 
 size_t rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__structure_state(
@@ -538,10 +762,10 @@ bool rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resiz
   return rosidl_runtime_c__uint8__Sequence__init(member, size);
 }
 
-static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__ChassisState_message_member_array[9] = {
+static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__ChassisState_message_member_array[13] = {
   {
     "wheel_rd",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -558,7 +782,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Cha
   },
   {
     "wheel_rf",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -575,7 +799,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Cha
   },
   {
     "wheel_lf",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -592,7 +816,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Cha
   },
   {
     "wheel_ld",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -609,7 +833,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Cha
   },
   {
     "steer_rd",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -626,7 +850,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Cha
   },
   {
     "steer_rf",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -643,7 +867,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Cha
   },
   {
     "steer_lf",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -660,7 +884,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Cha
   },
   {
     "steer_ld",  // name
-    rosidl_typesupport_introspection_c__ROS_TYPE_UINT8,  // type
+    rosidl_typesupport_introspection_c__ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     NULL,  // members of sub message
     true,  // is array
@@ -674,6 +898,74 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Cha
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_ld,  // fetch(index, &value) function pointer
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_ld,  // assign(index, value) function pointer
     rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_ld  // resize(index) function pointer
+  },
+  {
+    "steer_rd_d",  // name
+    rosidl_typesupport_introspection_c__ROS_TYPE_FLOAT,  // type
+    0,  // upper bound of string
+    NULL,  // members of sub message
+    true,  // is array
+    0,  // array size
+    false,  // is upper bound
+    offsetof(rm_interfaces__msg__ChassisState, steer_rd_d),  // bytes offset in struct
+    NULL,  // default value
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__steer_rd_d,  // size() function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_rd_d,  // get_const(index) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_rd_d,  // get(index) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_rd_d,  // fetch(index, &value) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_rd_d,  // assign(index, value) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_rd_d  // resize(index) function pointer
+  },
+  {
+    "steer_rf_d",  // name
+    rosidl_typesupport_introspection_c__ROS_TYPE_FLOAT,  // type
+    0,  // upper bound of string
+    NULL,  // members of sub message
+    true,  // is array
+    0,  // array size
+    false,  // is upper bound
+    offsetof(rm_interfaces__msg__ChassisState, steer_rf_d),  // bytes offset in struct
+    NULL,  // default value
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__steer_rf_d,  // size() function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_rf_d,  // get_const(index) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_rf_d,  // get(index) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_rf_d,  // fetch(index, &value) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_rf_d,  // assign(index, value) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_rf_d  // resize(index) function pointer
+  },
+  {
+    "steer_ld_d",  // name
+    rosidl_typesupport_introspection_c__ROS_TYPE_FLOAT,  // type
+    0,  // upper bound of string
+    NULL,  // members of sub message
+    true,  // is array
+    0,  // array size
+    false,  // is upper bound
+    offsetof(rm_interfaces__msg__ChassisState, steer_ld_d),  // bytes offset in struct
+    NULL,  // default value
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__steer_ld_d,  // size() function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_ld_d,  // get_const(index) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_ld_d,  // get(index) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_ld_d,  // fetch(index, &value) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_ld_d,  // assign(index, value) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_ld_d  // resize(index) function pointer
+  },
+  {
+    "steer_lf_d",  // name
+    rosidl_typesupport_introspection_c__ROS_TYPE_FLOAT,  // type
+    0,  // upper bound of string
+    NULL,  // members of sub message
+    true,  // is array
+    0,  // array size
+    false,  // is upper bound
+    offsetof(rm_interfaces__msg__ChassisState, steer_lf_d),  // bytes offset in struct
+    NULL,  // default value
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__size_function__ChassisState__steer_lf_d,  // size() function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_const_function__ChassisState__steer_lf_d,  // get_const(index) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__get_function__ChassisState__steer_lf_d,  // get(index) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__fetch_function__ChassisState__steer_lf_d,  // fetch(index, &value) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__assign_function__ChassisState__steer_lf_d,  // assign(index, value) function pointer
+    rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__resize_function__ChassisState__steer_lf_d  // resize(index) function pointer
   },
   {
     "structure_state",  // name
@@ -697,7 +989,7 @@ static rosidl_typesupport_introspection_c__MessageMember rm_interfaces__msg__Cha
 static const rosidl_typesupport_introspection_c__MessageMembers rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__ChassisState_message_members = {
   "rm_interfaces__msg",  // message namespace
   "ChassisState",  // message name
-  9,  // number of fields
+  13,  // number of fields
   sizeof(rm_interfaces__msg__ChassisState),
   rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__ChassisState_message_member_array,  // message members
   rm_interfaces__msg__ChassisState__rosidl_typesupport_introspection_c__ChassisState_init_function,  // function to initialize message memory (memory has to be allocated)

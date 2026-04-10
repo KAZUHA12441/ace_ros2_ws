@@ -39,451 +39,451 @@ void GimbalState_fini_function(void * message_memory)
 
 size_t size_function__GimbalState__pitch(const void * untyped_member)
 {
-  const auto * member = reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+  const auto * member = reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return member->size();
 }
 
 const void * get_const_function__GimbalState__pitch(const void * untyped_member, size_t index)
 {
   const auto & member =
-    *reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void * get_function__GimbalState__pitch(void * untyped_member, size_t index)
 {
   auto & member =
-    *reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void fetch_function__GimbalState__pitch(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const auto & item = *reinterpret_cast<const uint8_t *>(
+  const auto & item = *reinterpret_cast<const int16_t *>(
     get_const_function__GimbalState__pitch(untyped_member, index));
-  auto & value = *reinterpret_cast<uint8_t *>(untyped_value);
+  auto & value = *reinterpret_cast<int16_t *>(untyped_value);
   value = item;
 }
 
 void assign_function__GimbalState__pitch(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  auto & item = *reinterpret_cast<uint8_t *>(
+  auto & item = *reinterpret_cast<int16_t *>(
     get_function__GimbalState__pitch(untyped_member, index));
-  const auto & value = *reinterpret_cast<const uint8_t *>(untyped_value);
+  const auto & value = *reinterpret_cast<const int16_t *>(untyped_value);
   item = value;
 }
 
 void resize_function__GimbalState__pitch(void * untyped_member, size_t size)
 {
   auto * member =
-    reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   member->resize(size);
 }
 
 size_t size_function__GimbalState__yaw(const void * untyped_member)
 {
-  const auto * member = reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+  const auto * member = reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return member->size();
 }
 
 const void * get_const_function__GimbalState__yaw(const void * untyped_member, size_t index)
 {
   const auto & member =
-    *reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void * get_function__GimbalState__yaw(void * untyped_member, size_t index)
 {
   auto & member =
-    *reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void fetch_function__GimbalState__yaw(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const auto & item = *reinterpret_cast<const uint8_t *>(
+  const auto & item = *reinterpret_cast<const int16_t *>(
     get_const_function__GimbalState__yaw(untyped_member, index));
-  auto & value = *reinterpret_cast<uint8_t *>(untyped_value);
+  auto & value = *reinterpret_cast<int16_t *>(untyped_value);
   value = item;
 }
 
 void assign_function__GimbalState__yaw(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  auto & item = *reinterpret_cast<uint8_t *>(
+  auto & item = *reinterpret_cast<int16_t *>(
     get_function__GimbalState__yaw(untyped_member, index));
-  const auto & value = *reinterpret_cast<const uint8_t *>(untyped_value);
+  const auto & value = *reinterpret_cast<const int16_t *>(untyped_value);
   item = value;
 }
 
 void resize_function__GimbalState__yaw(void * untyped_member, size_t size)
 {
   auto * member =
-    reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   member->resize(size);
 }
 
 size_t size_function__GimbalState__roll(const void * untyped_member)
 {
-  const auto * member = reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+  const auto * member = reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return member->size();
 }
 
 const void * get_const_function__GimbalState__roll(const void * untyped_member, size_t index)
 {
   const auto & member =
-    *reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void * get_function__GimbalState__roll(void * untyped_member, size_t index)
 {
   auto & member =
-    *reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void fetch_function__GimbalState__roll(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const auto & item = *reinterpret_cast<const uint8_t *>(
+  const auto & item = *reinterpret_cast<const int16_t *>(
     get_const_function__GimbalState__roll(untyped_member, index));
-  auto & value = *reinterpret_cast<uint8_t *>(untyped_value);
+  auto & value = *reinterpret_cast<int16_t *>(untyped_value);
   value = item;
 }
 
 void assign_function__GimbalState__roll(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  auto & item = *reinterpret_cast<uint8_t *>(
+  auto & item = *reinterpret_cast<int16_t *>(
     get_function__GimbalState__roll(untyped_member, index));
-  const auto & value = *reinterpret_cast<const uint8_t *>(untyped_value);
+  const auto & value = *reinterpret_cast<const int16_t *>(untyped_value);
   item = value;
 }
 
 void resize_function__GimbalState__roll(void * untyped_member, size_t size)
 {
   auto * member =
-    reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   member->resize(size);
 }
 
 size_t size_function__GimbalState__image(const void * untyped_member)
 {
-  const auto * member = reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+  const auto * member = reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return member->size();
 }
 
 const void * get_const_function__GimbalState__image(const void * untyped_member, size_t index)
 {
   const auto & member =
-    *reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void * get_function__GimbalState__image(void * untyped_member, size_t index)
 {
   auto & member =
-    *reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void fetch_function__GimbalState__image(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const auto & item = *reinterpret_cast<const uint8_t *>(
+  const auto & item = *reinterpret_cast<const int16_t *>(
     get_const_function__GimbalState__image(untyped_member, index));
-  auto & value = *reinterpret_cast<uint8_t *>(untyped_value);
+  auto & value = *reinterpret_cast<int16_t *>(untyped_value);
   value = item;
 }
 
 void assign_function__GimbalState__image(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  auto & item = *reinterpret_cast<uint8_t *>(
+  auto & item = *reinterpret_cast<int16_t *>(
     get_function__GimbalState__image(untyped_member, index));
-  const auto & value = *reinterpret_cast<const uint8_t *>(untyped_value);
+  const auto & value = *reinterpret_cast<const int16_t *>(untyped_value);
   item = value;
 }
 
 void resize_function__GimbalState__image(void * untyped_member, size_t size)
 {
   auto * member =
-    reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   member->resize(size);
 }
 
 size_t size_function__GimbalState__fire_right_frist(const void * untyped_member)
 {
-  const auto * member = reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+  const auto * member = reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return member->size();
 }
 
 const void * get_const_function__GimbalState__fire_right_frist(const void * untyped_member, size_t index)
 {
   const auto & member =
-    *reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void * get_function__GimbalState__fire_right_frist(void * untyped_member, size_t index)
 {
   auto & member =
-    *reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void fetch_function__GimbalState__fire_right_frist(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const auto & item = *reinterpret_cast<const uint8_t *>(
+  const auto & item = *reinterpret_cast<const int16_t *>(
     get_const_function__GimbalState__fire_right_frist(untyped_member, index));
-  auto & value = *reinterpret_cast<uint8_t *>(untyped_value);
+  auto & value = *reinterpret_cast<int16_t *>(untyped_value);
   value = item;
 }
 
 void assign_function__GimbalState__fire_right_frist(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  auto & item = *reinterpret_cast<uint8_t *>(
+  auto & item = *reinterpret_cast<int16_t *>(
     get_function__GimbalState__fire_right_frist(untyped_member, index));
-  const auto & value = *reinterpret_cast<const uint8_t *>(untyped_value);
+  const auto & value = *reinterpret_cast<const int16_t *>(untyped_value);
   item = value;
 }
 
 void resize_function__GimbalState__fire_right_frist(void * untyped_member, size_t size)
 {
   auto * member =
-    reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   member->resize(size);
 }
 
 size_t size_function__GimbalState__fire_left_frist(const void * untyped_member)
 {
-  const auto * member = reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+  const auto * member = reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return member->size();
 }
 
 const void * get_const_function__GimbalState__fire_left_frist(const void * untyped_member, size_t index)
 {
   const auto & member =
-    *reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void * get_function__GimbalState__fire_left_frist(void * untyped_member, size_t index)
 {
   auto & member =
-    *reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void fetch_function__GimbalState__fire_left_frist(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const auto & item = *reinterpret_cast<const uint8_t *>(
+  const auto & item = *reinterpret_cast<const int16_t *>(
     get_const_function__GimbalState__fire_left_frist(untyped_member, index));
-  auto & value = *reinterpret_cast<uint8_t *>(untyped_value);
+  auto & value = *reinterpret_cast<int16_t *>(untyped_value);
   value = item;
 }
 
 void assign_function__GimbalState__fire_left_frist(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  auto & item = *reinterpret_cast<uint8_t *>(
+  auto & item = *reinterpret_cast<int16_t *>(
     get_function__GimbalState__fire_left_frist(untyped_member, index));
-  const auto & value = *reinterpret_cast<const uint8_t *>(untyped_value);
+  const auto & value = *reinterpret_cast<const int16_t *>(untyped_value);
   item = value;
 }
 
 void resize_function__GimbalState__fire_left_frist(void * untyped_member, size_t size)
 {
   auto * member =
-    reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   member->resize(size);
 }
 
 size_t size_function__GimbalState__fire_up_frist(const void * untyped_member)
 {
-  const auto * member = reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+  const auto * member = reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return member->size();
 }
 
 const void * get_const_function__GimbalState__fire_up_frist(const void * untyped_member, size_t index)
 {
   const auto & member =
-    *reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void * get_function__GimbalState__fire_up_frist(void * untyped_member, size_t index)
 {
   auto & member =
-    *reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void fetch_function__GimbalState__fire_up_frist(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const auto & item = *reinterpret_cast<const uint8_t *>(
+  const auto & item = *reinterpret_cast<const int16_t *>(
     get_const_function__GimbalState__fire_up_frist(untyped_member, index));
-  auto & value = *reinterpret_cast<uint8_t *>(untyped_value);
+  auto & value = *reinterpret_cast<int16_t *>(untyped_value);
   value = item;
 }
 
 void assign_function__GimbalState__fire_up_frist(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  auto & item = *reinterpret_cast<uint8_t *>(
+  auto & item = *reinterpret_cast<int16_t *>(
     get_function__GimbalState__fire_up_frist(untyped_member, index));
-  const auto & value = *reinterpret_cast<const uint8_t *>(untyped_value);
+  const auto & value = *reinterpret_cast<const int16_t *>(untyped_value);
   item = value;
 }
 
 void resize_function__GimbalState__fire_up_frist(void * untyped_member, size_t size)
 {
   auto * member =
-    reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   member->resize(size);
 }
 
 size_t size_function__GimbalState__fire_right_second(const void * untyped_member)
 {
-  const auto * member = reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+  const auto * member = reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return member->size();
 }
 
 const void * get_const_function__GimbalState__fire_right_second(const void * untyped_member, size_t index)
 {
   const auto & member =
-    *reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void * get_function__GimbalState__fire_right_second(void * untyped_member, size_t index)
 {
   auto & member =
-    *reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void fetch_function__GimbalState__fire_right_second(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const auto & item = *reinterpret_cast<const uint8_t *>(
+  const auto & item = *reinterpret_cast<const int16_t *>(
     get_const_function__GimbalState__fire_right_second(untyped_member, index));
-  auto & value = *reinterpret_cast<uint8_t *>(untyped_value);
+  auto & value = *reinterpret_cast<int16_t *>(untyped_value);
   value = item;
 }
 
 void assign_function__GimbalState__fire_right_second(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  auto & item = *reinterpret_cast<uint8_t *>(
+  auto & item = *reinterpret_cast<int16_t *>(
     get_function__GimbalState__fire_right_second(untyped_member, index));
-  const auto & value = *reinterpret_cast<const uint8_t *>(untyped_value);
+  const auto & value = *reinterpret_cast<const int16_t *>(untyped_value);
   item = value;
 }
 
 void resize_function__GimbalState__fire_right_second(void * untyped_member, size_t size)
 {
   auto * member =
-    reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   member->resize(size);
 }
 
 size_t size_function__GimbalState__fire_left_second(const void * untyped_member)
 {
-  const auto * member = reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+  const auto * member = reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return member->size();
 }
 
 const void * get_const_function__GimbalState__fire_left_second(const void * untyped_member, size_t index)
 {
   const auto & member =
-    *reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void * get_function__GimbalState__fire_left_second(void * untyped_member, size_t index)
 {
   auto & member =
-    *reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void fetch_function__GimbalState__fire_left_second(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const auto & item = *reinterpret_cast<const uint8_t *>(
+  const auto & item = *reinterpret_cast<const int16_t *>(
     get_const_function__GimbalState__fire_left_second(untyped_member, index));
-  auto & value = *reinterpret_cast<uint8_t *>(untyped_value);
+  auto & value = *reinterpret_cast<int16_t *>(untyped_value);
   value = item;
 }
 
 void assign_function__GimbalState__fire_left_second(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  auto & item = *reinterpret_cast<uint8_t *>(
+  auto & item = *reinterpret_cast<int16_t *>(
     get_function__GimbalState__fire_left_second(untyped_member, index));
-  const auto & value = *reinterpret_cast<const uint8_t *>(untyped_value);
+  const auto & value = *reinterpret_cast<const int16_t *>(untyped_value);
   item = value;
 }
 
 void resize_function__GimbalState__fire_left_second(void * untyped_member, size_t size)
 {
   auto * member =
-    reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   member->resize(size);
 }
 
 size_t size_function__GimbalState__fire_up_second(const void * untyped_member)
 {
-  const auto * member = reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+  const auto * member = reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return member->size();
 }
 
 const void * get_const_function__GimbalState__fire_up_second(const void * untyped_member, size_t index)
 {
   const auto & member =
-    *reinterpret_cast<const std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<const std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void * get_function__GimbalState__fire_up_second(void * untyped_member, size_t index)
 {
   auto & member =
-    *reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    *reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   return &member[index];
 }
 
 void fetch_function__GimbalState__fire_up_second(
   const void * untyped_member, size_t index, void * untyped_value)
 {
-  const auto & item = *reinterpret_cast<const uint8_t *>(
+  const auto & item = *reinterpret_cast<const int16_t *>(
     get_const_function__GimbalState__fire_up_second(untyped_member, index));
-  auto & value = *reinterpret_cast<uint8_t *>(untyped_value);
+  auto & value = *reinterpret_cast<int16_t *>(untyped_value);
   value = item;
 }
 
 void assign_function__GimbalState__fire_up_second(
   void * untyped_member, size_t index, const void * untyped_value)
 {
-  auto & item = *reinterpret_cast<uint8_t *>(
+  auto & item = *reinterpret_cast<int16_t *>(
     get_function__GimbalState__fire_up_second(untyped_member, index));
-  const auto & value = *reinterpret_cast<const uint8_t *>(untyped_value);
+  const auto & value = *reinterpret_cast<const int16_t *>(untyped_value);
   item = value;
 }
 
 void resize_function__GimbalState__fire_up_second(void * untyped_member, size_t size)
 {
   auto * member =
-    reinterpret_cast<std::vector<uint8_t> *>(untyped_member);
+    reinterpret_cast<std::vector<int16_t> *>(untyped_member);
   member->resize(size);
 }
 
@@ -535,7 +535,7 @@ void resize_function__GimbalState__structure_state(void * untyped_member, size_t
 static const ::rosidl_typesupport_introspection_cpp::MessageMember GimbalState_message_member_array[11] = {
   {
     "pitch",  // name
-    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_UINT8,  // type
+    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     nullptr,  // members of sub message
     true,  // is array
@@ -552,7 +552,7 @@ static const ::rosidl_typesupport_introspection_cpp::MessageMember GimbalState_m
   },
   {
     "yaw",  // name
-    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_UINT8,  // type
+    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     nullptr,  // members of sub message
     true,  // is array
@@ -569,7 +569,7 @@ static const ::rosidl_typesupport_introspection_cpp::MessageMember GimbalState_m
   },
   {
     "roll",  // name
-    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_UINT8,  // type
+    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     nullptr,  // members of sub message
     true,  // is array
@@ -586,7 +586,7 @@ static const ::rosidl_typesupport_introspection_cpp::MessageMember GimbalState_m
   },
   {
     "image",  // name
-    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_UINT8,  // type
+    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     nullptr,  // members of sub message
     true,  // is array
@@ -603,7 +603,7 @@ static const ::rosidl_typesupport_introspection_cpp::MessageMember GimbalState_m
   },
   {
     "fire_right_frist",  // name
-    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_UINT8,  // type
+    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     nullptr,  // members of sub message
     true,  // is array
@@ -620,7 +620,7 @@ static const ::rosidl_typesupport_introspection_cpp::MessageMember GimbalState_m
   },
   {
     "fire_left_frist",  // name
-    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_UINT8,  // type
+    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     nullptr,  // members of sub message
     true,  // is array
@@ -637,7 +637,7 @@ static const ::rosidl_typesupport_introspection_cpp::MessageMember GimbalState_m
   },
   {
     "fire_up_frist",  // name
-    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_UINT8,  // type
+    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     nullptr,  // members of sub message
     true,  // is array
@@ -654,7 +654,7 @@ static const ::rosidl_typesupport_introspection_cpp::MessageMember GimbalState_m
   },
   {
     "fire_right_second",  // name
-    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_UINT8,  // type
+    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     nullptr,  // members of sub message
     true,  // is array
@@ -671,7 +671,7 @@ static const ::rosidl_typesupport_introspection_cpp::MessageMember GimbalState_m
   },
   {
     "fire_left_second",  // name
-    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_UINT8,  // type
+    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     nullptr,  // members of sub message
     true,  // is array
@@ -688,7 +688,7 @@ static const ::rosidl_typesupport_introspection_cpp::MessageMember GimbalState_m
   },
   {
     "fire_up_second",  // name
-    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_UINT8,  // type
+    ::rosidl_typesupport_introspection_cpp::ROS_TYPE_INT16,  // type
     0,  // upper bound of string
     nullptr,  // members of sub message
     true,  // is array

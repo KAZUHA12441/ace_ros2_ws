@@ -20,6 +20,10 @@
 // Member `steer_rf`
 // Member `steer_lf`
 // Member `steer_ld`
+// Member `steer_rd_d`
+// Member `steer_rf_d`
+// Member `steer_ld_d`
+// Member `steer_lf_d`
 // Member `structure_state`
 #include "rosidl_runtime_c/primitives_sequence_functions.h"
 
@@ -30,42 +34,62 @@ rm_interfaces__msg__ChassisState__init(rm_interfaces__msg__ChassisState * msg)
     return false;
   }
   // wheel_rd
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->wheel_rd, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->wheel_rd, 0)) {
     rm_interfaces__msg__ChassisState__fini(msg);
     return false;
   }
   // wheel_rf
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->wheel_rf, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->wheel_rf, 0)) {
     rm_interfaces__msg__ChassisState__fini(msg);
     return false;
   }
   // wheel_lf
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->wheel_lf, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->wheel_lf, 0)) {
     rm_interfaces__msg__ChassisState__fini(msg);
     return false;
   }
   // wheel_ld
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->wheel_ld, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->wheel_ld, 0)) {
     rm_interfaces__msg__ChassisState__fini(msg);
     return false;
   }
   // steer_rd
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->steer_rd, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->steer_rd, 0)) {
     rm_interfaces__msg__ChassisState__fini(msg);
     return false;
   }
   // steer_rf
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->steer_rf, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->steer_rf, 0)) {
     rm_interfaces__msg__ChassisState__fini(msg);
     return false;
   }
   // steer_lf
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->steer_lf, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->steer_lf, 0)) {
     rm_interfaces__msg__ChassisState__fini(msg);
     return false;
   }
   // steer_ld
-  if (!rosidl_runtime_c__uint8__Sequence__init(&msg->steer_ld, 0)) {
+  if (!rosidl_runtime_c__int16__Sequence__init(&msg->steer_ld, 0)) {
+    rm_interfaces__msg__ChassisState__fini(msg);
+    return false;
+  }
+  // steer_rd_d
+  if (!rosidl_runtime_c__float__Sequence__init(&msg->steer_rd_d, 0)) {
+    rm_interfaces__msg__ChassisState__fini(msg);
+    return false;
+  }
+  // steer_rf_d
+  if (!rosidl_runtime_c__float__Sequence__init(&msg->steer_rf_d, 0)) {
+    rm_interfaces__msg__ChassisState__fini(msg);
+    return false;
+  }
+  // steer_ld_d
+  if (!rosidl_runtime_c__float__Sequence__init(&msg->steer_ld_d, 0)) {
+    rm_interfaces__msg__ChassisState__fini(msg);
+    return false;
+  }
+  // steer_lf_d
+  if (!rosidl_runtime_c__float__Sequence__init(&msg->steer_lf_d, 0)) {
     rm_interfaces__msg__ChassisState__fini(msg);
     return false;
   }
@@ -84,21 +108,29 @@ rm_interfaces__msg__ChassisState__fini(rm_interfaces__msg__ChassisState * msg)
     return;
   }
   // wheel_rd
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->wheel_rd);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->wheel_rd);
   // wheel_rf
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->wheel_rf);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->wheel_rf);
   // wheel_lf
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->wheel_lf);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->wheel_lf);
   // wheel_ld
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->wheel_ld);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->wheel_ld);
   // steer_rd
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->steer_rd);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->steer_rd);
   // steer_rf
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->steer_rf);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->steer_rf);
   // steer_lf
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->steer_lf);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->steer_lf);
   // steer_ld
-  rosidl_runtime_c__uint8__Sequence__fini(&msg->steer_ld);
+  rosidl_runtime_c__int16__Sequence__fini(&msg->steer_ld);
+  // steer_rd_d
+  rosidl_runtime_c__float__Sequence__fini(&msg->steer_rd_d);
+  // steer_rf_d
+  rosidl_runtime_c__float__Sequence__fini(&msg->steer_rf_d);
+  // steer_ld_d
+  rosidl_runtime_c__float__Sequence__fini(&msg->steer_ld_d);
+  // steer_lf_d
+  rosidl_runtime_c__float__Sequence__fini(&msg->steer_lf_d);
   // structure_state
   rosidl_runtime_c__uint8__Sequence__fini(&msg->structure_state);
 }
@@ -110,50 +142,74 @@ rm_interfaces__msg__ChassisState__are_equal(const rm_interfaces__msg__ChassisSta
     return false;
   }
   // wheel_rd
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->wheel_rd), &(rhs->wheel_rd)))
   {
     return false;
   }
   // wheel_rf
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->wheel_rf), &(rhs->wheel_rf)))
   {
     return false;
   }
   // wheel_lf
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->wheel_lf), &(rhs->wheel_lf)))
   {
     return false;
   }
   // wheel_ld
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->wheel_ld), &(rhs->wheel_ld)))
   {
     return false;
   }
   // steer_rd
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->steer_rd), &(rhs->steer_rd)))
   {
     return false;
   }
   // steer_rf
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->steer_rf), &(rhs->steer_rf)))
   {
     return false;
   }
   // steer_lf
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->steer_lf), &(rhs->steer_lf)))
   {
     return false;
   }
   // steer_ld
-  if (!rosidl_runtime_c__uint8__Sequence__are_equal(
+  if (!rosidl_runtime_c__int16__Sequence__are_equal(
       &(lhs->steer_ld), &(rhs->steer_ld)))
+  {
+    return false;
+  }
+  // steer_rd_d
+  if (!rosidl_runtime_c__float__Sequence__are_equal(
+      &(lhs->steer_rd_d), &(rhs->steer_rd_d)))
+  {
+    return false;
+  }
+  // steer_rf_d
+  if (!rosidl_runtime_c__float__Sequence__are_equal(
+      &(lhs->steer_rf_d), &(rhs->steer_rf_d)))
+  {
+    return false;
+  }
+  // steer_ld_d
+  if (!rosidl_runtime_c__float__Sequence__are_equal(
+      &(lhs->steer_ld_d), &(rhs->steer_ld_d)))
+  {
+    return false;
+  }
+  // steer_lf_d
+  if (!rosidl_runtime_c__float__Sequence__are_equal(
+      &(lhs->steer_lf_d), &(rhs->steer_lf_d)))
   {
     return false;
   }
@@ -175,50 +231,74 @@ rm_interfaces__msg__ChassisState__copy(
     return false;
   }
   // wheel_rd
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->wheel_rd), &(output->wheel_rd)))
   {
     return false;
   }
   // wheel_rf
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->wheel_rf), &(output->wheel_rf)))
   {
     return false;
   }
   // wheel_lf
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->wheel_lf), &(output->wheel_lf)))
   {
     return false;
   }
   // wheel_ld
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->wheel_ld), &(output->wheel_ld)))
   {
     return false;
   }
   // steer_rd
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->steer_rd), &(output->steer_rd)))
   {
     return false;
   }
   // steer_rf
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->steer_rf), &(output->steer_rf)))
   {
     return false;
   }
   // steer_lf
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->steer_lf), &(output->steer_lf)))
   {
     return false;
   }
   // steer_ld
-  if (!rosidl_runtime_c__uint8__Sequence__copy(
+  if (!rosidl_runtime_c__int16__Sequence__copy(
       &(input->steer_ld), &(output->steer_ld)))
+  {
+    return false;
+  }
+  // steer_rd_d
+  if (!rosidl_runtime_c__float__Sequence__copy(
+      &(input->steer_rd_d), &(output->steer_rd_d)))
+  {
+    return false;
+  }
+  // steer_rf_d
+  if (!rosidl_runtime_c__float__Sequence__copy(
+      &(input->steer_rf_d), &(output->steer_rf_d)))
+  {
+    return false;
+  }
+  // steer_ld_d
+  if (!rosidl_runtime_c__float__Sequence__copy(
+      &(input->steer_ld_d), &(output->steer_ld_d)))
+  {
+    return false;
+  }
+  // steer_lf_d
+  if (!rosidl_runtime_c__float__Sequence__copy(
+      &(input->steer_lf_d), &(output->steer_lf_d)))
   {
     return false;
   }

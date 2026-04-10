@@ -2,6 +2,7 @@
 #include "rclcpp/rclcpp.hpp"
 #include "rm_interfaces/msg/master_chassis_cmd.hpp"
 #include "rm_interfaces/msg/chassis_solve.hpp"
+#include "rm_interfaces/msg/chassis_state.hpp"
 
 namespace solver
 {
@@ -16,7 +17,11 @@ namespace solver
 
             private:
 
-            void solverCallback(const rm_interfaces::msg::MasterChassisCmd::SharedPtr msg);
+            void solverCallback();
+
+            void getSetValueCallback(const rm_interfaces::msg::MasterChassisCmd::SharedPtr msg);
+            
+            void getSteerAngleCallback(const rm_interfaces::msg::ChassisState::SharedPtr msg);
 
             void getParams();
 
@@ -43,18 +48,25 @@ namespace solver
                     float lf;
                 }steer;
             }output;
+
+            struct
+            {
+               uint16_t lf;
+               uint16_t ld;
+               uint16_t rf;
+               uint16_t rd;
+            }init_steer_encode;
             
             
 
             float car_length;
             float car_width;
             float rotate_gain;
-
             
             rclcpp::Subscription<rm_interfaces::msg::MasterChassisCmd>::SharedPtr cmd_sub;
             rclcpp::Publisher<rm_interfaces::msg::ChassisSolve>::SharedPtr solve_value_pub;
-
-            
+            rclcpp::Subscription<rm_interfaces::msg::ChassisState>::SharedPtr steer_angle_sub;
+            rclcpp::TimerBase::SharedPtr timer;
         };
     }
 }

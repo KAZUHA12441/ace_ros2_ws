@@ -5,28 +5,30 @@
 
 module rm_interfaces {
   module msg {
+    @verbatim (language="comment", text=
+      "按位置来分 0：位置 1:速度 2:力矩/电流 (只限dji)")
     struct GimbalState {
-      sequence<uint8> pitch;
+      sequence<int16> pitch;
 
-      sequence<uint8> yaw;
+      sequence<int16> yaw;
 
-      sequence<uint8> roll;
+      sequence<int16> roll;
 
-      sequence<uint8> image;
+      sequence<int16> image;
 
       @verbatim (language="comment", text=
         "多级")
-      sequence<uint8> fire_right_frist;
+      sequence<int16> fire_right_frist;
 
-      sequence<uint8> fire_left_frist;
+      sequence<int16> fire_left_frist;
 
-      sequence<uint8> fire_up_frist;
+      sequence<int16> fire_up_frist;
 
-      sequence<uint8> fire_right_second;
+      sequence<int16> fire_right_second;
 
-      sequence<uint8> fire_left_second;
+      sequence<int16> fire_left_second;
 
-      sequence<uint8> fire_up_second;
+      sequence<int16> fire_up_second;
 
       sequence<uint8> structure_state;
     };

@@ -5,22 +5,34 @@
 
 module rm_interfaces {
   module msg {
+    @verbatim (language="comment", text=
+      "按位置来分 0：位置 1:速度 2:力矩/电流 (只限dji)")
     struct ChassisState {
-      sequence<uint8> wheel_rd;
+      sequence<int16> wheel_rd;
 
-      sequence<uint8> wheel_rf;
+      sequence<int16> wheel_rf;
 
-      sequence<uint8> wheel_lf;
+      sequence<int16> wheel_lf;
 
-      sequence<uint8> wheel_ld;
+      sequence<int16> wheel_ld;
 
-      sequence<uint8> steer_rd;
+      sequence<int16> steer_rd;
 
-      sequence<uint8> steer_rf;
+      sequence<int16> steer_rf;
 
-      sequence<uint8> steer_lf;
+      sequence<int16> steer_lf;
 
-      sequence<uint8> steer_ld;
+      sequence<int16> steer_ld;
+
+      @verbatim (language="comment", text=
+        "达妙")
+      sequence<float> steer_rd_d;
+
+      sequence<float> steer_rf_d;
+
+      sequence<float> steer_ld_d;
+
+      sequence<float> steer_lf_d;
 
       sequence<uint8> structure_state;
     };

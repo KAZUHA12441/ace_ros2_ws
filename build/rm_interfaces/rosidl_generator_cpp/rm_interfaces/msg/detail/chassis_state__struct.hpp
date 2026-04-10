@@ -46,80 +46,116 @@ struct ChassisState_
 
   // field types and members
   using _wheel_rd_type =
-    std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>>;
+    std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>>;
   _wheel_rd_type wheel_rd;
   using _wheel_rf_type =
-    std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>>;
+    std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>>;
   _wheel_rf_type wheel_rf;
   using _wheel_lf_type =
-    std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>>;
+    std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>>;
   _wheel_lf_type wheel_lf;
   using _wheel_ld_type =
-    std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>>;
+    std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>>;
   _wheel_ld_type wheel_ld;
   using _steer_rd_type =
-    std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>>;
+    std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>>;
   _steer_rd_type steer_rd;
   using _steer_rf_type =
-    std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>>;
+    std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>>;
   _steer_rf_type steer_rf;
   using _steer_lf_type =
-    std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>>;
+    std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>>;
   _steer_lf_type steer_lf;
   using _steer_ld_type =
-    std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>>;
+    std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>>;
   _steer_ld_type steer_ld;
+  using _steer_rd_d_type =
+    std::vector<float, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<float>>;
+  _steer_rd_d_type steer_rd_d;
+  using _steer_rf_d_type =
+    std::vector<float, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<float>>;
+  _steer_rf_d_type steer_rf_d;
+  using _steer_ld_d_type =
+    std::vector<float, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<float>>;
+  _steer_ld_d_type steer_ld_d;
+  using _steer_lf_d_type =
+    std::vector<float, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<float>>;
+  _steer_lf_d_type steer_lf_d;
   using _structure_state_type =
     std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>>;
   _structure_state_type structure_state;
 
   // setters for named parameter idiom
   Type & set__wheel_rd(
-    const std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>> & _arg)
+    const std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>> & _arg)
   {
     this->wheel_rd = _arg;
     return *this;
   }
   Type & set__wheel_rf(
-    const std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>> & _arg)
+    const std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>> & _arg)
   {
     this->wheel_rf = _arg;
     return *this;
   }
   Type & set__wheel_lf(
-    const std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>> & _arg)
+    const std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>> & _arg)
   {
     this->wheel_lf = _arg;
     return *this;
   }
   Type & set__wheel_ld(
-    const std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>> & _arg)
+    const std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>> & _arg)
   {
     this->wheel_ld = _arg;
     return *this;
   }
   Type & set__steer_rd(
-    const std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>> & _arg)
+    const std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>> & _arg)
   {
     this->steer_rd = _arg;
     return *this;
   }
   Type & set__steer_rf(
-    const std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>> & _arg)
+    const std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>> & _arg)
   {
     this->steer_rf = _arg;
     return *this;
   }
   Type & set__steer_lf(
-    const std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>> & _arg)
+    const std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>> & _arg)
   {
     this->steer_lf = _arg;
     return *this;
   }
   Type & set__steer_ld(
-    const std::vector<uint8_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<uint8_t>> & _arg)
+    const std::vector<int16_t, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<int16_t>> & _arg)
   {
     this->steer_ld = _arg;
+    return *this;
+  }
+  Type & set__steer_rd_d(
+    const std::vector<float, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<float>> & _arg)
+  {
+    this->steer_rd_d = _arg;
+    return *this;
+  }
+  Type & set__steer_rf_d(
+    const std::vector<float, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<float>> & _arg)
+  {
+    this->steer_rf_d = _arg;
+    return *this;
+  }
+  Type & set__steer_ld_d(
+    const std::vector<float, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<float>> & _arg)
+  {
+    this->steer_ld_d = _arg;
+    return *this;
+  }
+  Type & set__steer_lf_d(
+    const std::vector<float, typename std::allocator_traits<ContainerAllocator>::template rebind_alloc<float>> & _arg)
+  {
+    this->steer_lf_d = _arg;
     return *this;
   }
   Type & set__structure_state(
@@ -193,6 +229,18 @@ struct ChassisState_
       return false;
     }
     if (this->steer_ld != other.steer_ld) {
+      return false;
+    }
+    if (this->steer_rd_d != other.steer_rd_d) {
+      return false;
+    }
+    if (this->steer_rf_d != other.steer_rf_d) {
+      return false;
+    }
+    if (this->steer_ld_d != other.steer_ld_d) {
+      return false;
+    }
+    if (this->steer_lf_d != other.steer_lf_d) {
       return false;
     }
     if (this->structure_state != other.structure_state) {

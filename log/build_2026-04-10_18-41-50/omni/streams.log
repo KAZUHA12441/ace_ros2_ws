@@ -1,0 +1,36 @@
+[0.051s] Invoking command in '/home/kazuha12441/ace_ros2_ws/build/omni': AMENT_PREFIX_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kazuha12441/ace_ros2_ws/build/omni -- -j2 -l2
+[0.164s] [ 25%] [32mBuilding CXX object CMakeFiles/omni.dir/src/omni.cpp.o[0m
+[19.595s] [ 50%] [32m[1mLinking CXX shared library libomni.so[0m
+[20.527s] [ 50%] Built target omni
+[20.617s] [100%] Built target omni_node
+[20.648s] Invoked command in '/home/kazuha12441/ace_ros2_ws/build/omni' returned '0': AMENT_PREFIX_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kazuha12441/ace_ros2_ws/build/omni -- -j2 -l2
+[20.649s] Invoking command in '/home/kazuha12441/ace_ros2_ws/build/omni': AMENT_PREFIX_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/kazuha12441/ace_ros2_ws/build/omni
+[20.677s] -- Install configuration: ""
+[20.679s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/lib/omni/omni_node
+[20.680s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/include/omni
+[20.685s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/include/omni/omni
+[20.685s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/include/omni/omni/omni.hpp
+[20.685s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/environment/library_path.sh
+[20.685s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/environment/library_path.dsv
+[20.685s] -- Installing: /home/kazuha12441/ace_ros2_ws/install/omni/lib/libomni.so
+[20.708s] -- Set runtime path of "/home/kazuha12441/ace_ros2_ws/install/omni/lib/libomni.so" to ""
+[20.709s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/ament_index/resource_index/package_run_dependencies/omni
+[20.709s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/ament_index/resource_index/parent_prefix_path/omni
+[20.709s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/environment/ament_prefix_path.sh
+[20.721s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/environment/ament_prefix_path.dsv
+[20.721s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/environment/path.sh
+[20.721s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/environment/path.dsv
+[20.721s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/local_setup.bash
+[20.721s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/local_setup.sh
+[20.721s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/local_setup.zsh
+[20.721s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/local_setup.dsv
+[20.721s] -- Installing: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/package.dsv
+[20.721s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/ament_index/resource_index/packages/omni
+[20.721s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/ament_index/resource_index/rclcpp_components/omni
+[20.721s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/cmake/ament_cmake_export_dependencies-extras.cmake
+[20.721s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/cmake/ament_cmake_export_include_directories-extras.cmake
+[20.721s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/cmake/ament_cmake_export_libraries-extras.cmake
+[20.722s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/cmake/omniConfig.cmake
+[20.722s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/cmake/omniConfig-version.cmake
+[20.722s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/package.xml
+[20.722s] Invoked command in '/home/kazuha12441/ace_ros2_ws/build/omni' returned '0': AMENT_PREFIX_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/kazuha12441/ace_ros2_ws/build/omni

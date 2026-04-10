@@ -17,7 +17,11 @@ namespace solver
 
             private:
 
-            void solverCallback(const rm_interfaces::msg::MasterChassisCmd::SharedPtr msg);
+            void solverCallback();
+
+            void getSetValueCallback(const rm_interfaces::msg::MasterChassisCmd::SharedPtr msg);
+            
+            void getSteerAngleCallback(const rm_interfaces::msg::ChassisState::SharedPtr msg);
 
             void getParams();
 
@@ -53,6 +57,13 @@ namespace solver
                uint16_t rd;
             }init_steer_encode;
             
+            struct
+            {
+                float lf;
+                float ld;
+                float rf;
+                float rd;
+            }steer_now_angle;
             
 
             float car_length;
@@ -61,8 +72,8 @@ namespace solver
             
             rclcpp::Subscription<rm_interfaces::msg::MasterChassisCmd>::SharedPtr cmd_sub;
             rclcpp::Publisher<rm_interfaces::msg::ChassisSolve>::SharedPtr solve_value_pub;
-            rclcpp::Subscription<rm_interfaces::msg::ChassisState> steer_angle_sub;
-            
+            rclcpp::Subscription<rm_interfaces::msg::ChassisState>::SharedPtr steer_angle_sub;
+            rclcpp::TimerBase::SharedPtr timer;
         };
     }
 }
