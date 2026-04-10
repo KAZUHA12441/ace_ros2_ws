@@ -1,0 +1,44 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rm_interfaces/msg/ArmState.msg
+// generated code does not contain a copyright notice
+
+
+module rm_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "6自由度关节信息")
+    struct ArmState {
+      sequence<uint8> joint1;
+
+      sequence<uint8> joint2;
+
+      sequence<uint8> joint3;
+
+      sequence<uint8> joint4;
+
+      sequence<uint8> joint5;
+
+      sequence<uint8> joint6;
+
+      @verbatim (language="comment", text=
+        "图传状态")
+      sequence<uint8> image;
+
+      uint8 image_state;
+
+      @verbatim (language="comment", text=
+        "气泵状态")
+      uint8 pump_state;
+
+      @verbatim (language="comment", text=
+        "夹爪状态")
+      sequence<uint8> clamp_claw;
+
+      uint8 clamp_claw_state;
+
+      @verbatim (language="comment", text=
+        "各机构信息（在线或离线）")
+      sequence<uint8> structure_state;
+    };
+  };
+};

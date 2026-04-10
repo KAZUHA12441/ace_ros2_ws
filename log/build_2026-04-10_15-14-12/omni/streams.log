@@ -1,0 +1,37 @@
+[0.032s] Invoking command in '/home/kazuha12441/ace_ros2_ws/build/omni': CMAKE_PREFIX_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces:/home/kazuha12441/ace_ros2_ws/install/steer:/home/kazuha12441/ace_ros2_ws/install/rm_serial_driver:/home/kazuha12441/ace_ros2_ws/install/omni:/home/kazuha12441/ace_ros2_ws/install/mecanum:/home/kazuha12441/ace_ros2_ws/install/rm_core:/home/kazuha12441/ace_ros2_ws/install/bmi088:/home/kazuha12441/ace_ros2_ws/install/algorithm_lib:/opt/ros/humble LD_LIBRARY_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/lib:/home/kazuha12441/ace_ros2_ws/install/steer/lib:/home/kazuha12441/ace_ros2_ws/install/rm_serial_driver/lib:/home/kazuha12441/ace_ros2_ws/install/omni/lib:/home/kazuha12441/ace_ros2_ws/install/mecanum/lib:/home/kazuha12441/ace_ros2_ws/install/rm_core/lib:/home/kazuha12441/ace_ros2_ws/install/algorithm_lib/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/kazuha12441/ace_ros2_ws/build/omni -- -j2 -l2
+[0.133s] [35m[1mConsolidate compiler generated dependencies of target omni[0m
+[0.169s] [ 25%] [32mBuilding CXX object CMakeFiles/omni.dir/src/omni.cpp.o[0m
+[8.134s] [ 50%] [32m[1mLinking CXX shared library libomni.so[0m
+[8.534s] [ 50%] Built target omni
+[8.585s] [100%] Built target omni_node
+[8.604s] Invoked command in '/home/kazuha12441/ace_ros2_ws/build/omni' returned '0': CMAKE_PREFIX_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces:/home/kazuha12441/ace_ros2_ws/install/steer:/home/kazuha12441/ace_ros2_ws/install/rm_serial_driver:/home/kazuha12441/ace_ros2_ws/install/omni:/home/kazuha12441/ace_ros2_ws/install/mecanum:/home/kazuha12441/ace_ros2_ws/install/rm_core:/home/kazuha12441/ace_ros2_ws/install/bmi088:/home/kazuha12441/ace_ros2_ws/install/algorithm_lib:/opt/ros/humble LD_LIBRARY_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/lib:/home/kazuha12441/ace_ros2_ws/install/steer/lib:/home/kazuha12441/ace_ros2_ws/install/rm_serial_driver/lib:/home/kazuha12441/ace_ros2_ws/install/omni/lib:/home/kazuha12441/ace_ros2_ws/install/mecanum/lib:/home/kazuha12441/ace_ros2_ws/install/rm_core/lib:/home/kazuha12441/ace_ros2_ws/install/algorithm_lib/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/kazuha12441/ace_ros2_ws/build/omni -- -j2 -l2
+[8.606s] Invoking command in '/home/kazuha12441/ace_ros2_ws/build/omni': CMAKE_PREFIX_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces:/home/kazuha12441/ace_ros2_ws/install/steer:/home/kazuha12441/ace_ros2_ws/install/rm_serial_driver:/home/kazuha12441/ace_ros2_ws/install/omni:/home/kazuha12441/ace_ros2_ws/install/mecanum:/home/kazuha12441/ace_ros2_ws/install/rm_core:/home/kazuha12441/ace_ros2_ws/install/bmi088:/home/kazuha12441/ace_ros2_ws/install/algorithm_lib:/opt/ros/humble LD_LIBRARY_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/lib:/home/kazuha12441/ace_ros2_ws/install/steer/lib:/home/kazuha12441/ace_ros2_ws/install/rm_serial_driver/lib:/home/kazuha12441/ace_ros2_ws/install/omni/lib:/home/kazuha12441/ace_ros2_ws/install/mecanum/lib:/home/kazuha12441/ace_ros2_ws/install/rm_core/lib:/home/kazuha12441/ace_ros2_ws/install/algorithm_lib/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/kazuha12441/ace_ros2_ws/build/omni
+[8.621s] -- Install configuration: ""
+[8.622s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/lib/omni/omni_node
+[8.623s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/include/omni
+[8.623s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/include/omni/omni
+[8.623s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/include/omni/omni/omni.hpp
+[8.623s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/environment/library_path.sh
+[8.623s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/environment/library_path.dsv
+[8.625s] -- Installing: /home/kazuha12441/ace_ros2_ws/install/omni/lib/libomni.so
+[8.639s] -- Set runtime path of "/home/kazuha12441/ace_ros2_ws/install/omni/lib/libomni.so" to ""
+[8.639s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/ament_index/resource_index/package_run_dependencies/omni
+[8.639s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/ament_index/resource_index/parent_prefix_path/omni
+[8.639s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/environment/ament_prefix_path.sh
+[8.639s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/environment/ament_prefix_path.dsv
+[8.640s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/environment/path.sh
+[8.640s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/environment/path.dsv
+[8.640s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/local_setup.bash
+[8.640s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/local_setup.sh
+[8.640s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/local_setup.zsh
+[8.640s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/local_setup.dsv
+[8.640s] -- Installing: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/package.dsv
+[8.641s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/ament_index/resource_index/packages/omni
+[8.641s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/ament_index/resource_index/rclcpp_components/omni
+[8.641s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/cmake/ament_cmake_export_dependencies-extras.cmake
+[8.641s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/cmake/ament_cmake_export_include_directories-extras.cmake
+[8.641s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/cmake/ament_cmake_export_libraries-extras.cmake
+[8.641s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/cmake/omniConfig.cmake
+[8.641s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/cmake/omniConfig-version.cmake
+[8.641s] -- Up-to-date: /home/kazuha12441/ace_ros2_ws/install/omni/share/omni/package.xml
+[8.644s] Invoked command in '/home/kazuha12441/ace_ros2_ws/build/omni' returned '0': CMAKE_PREFIX_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces:/home/kazuha12441/ace_ros2_ws/install/steer:/home/kazuha12441/ace_ros2_ws/install/rm_serial_driver:/home/kazuha12441/ace_ros2_ws/install/omni:/home/kazuha12441/ace_ros2_ws/install/mecanum:/home/kazuha12441/ace_ros2_ws/install/rm_core:/home/kazuha12441/ace_ros2_ws/install/bmi088:/home/kazuha12441/ace_ros2_ws/install/algorithm_lib:/opt/ros/humble LD_LIBRARY_PATH=/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/lib:/home/kazuha12441/ace_ros2_ws/install/steer/lib:/home/kazuha12441/ace_ros2_ws/install/rm_serial_driver/lib:/home/kazuha12441/ace_ros2_ws/install/omni/lib:/home/kazuha12441/ace_ros2_ws/install/mecanum/lib:/home/kazuha12441/ace_ros2_ws/install/rm_core/lib:/home/kazuha12441/ace_ros2_ws/install/algorithm_lib/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/kazuha12441/ace_ros2_ws/build/omni

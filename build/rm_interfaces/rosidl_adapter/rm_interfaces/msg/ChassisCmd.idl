@@ -1,0 +1,32 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rm_interfaces/msg/ChassisCmd.msg
+// generated code does not contain a copyright notice
+
+
+module rm_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "达妙   ")
+    struct ChassisCmd {
+      sequence<uint8> damiao_motor_rd;
+
+      sequence<uint8> damiao_motor_rf;
+
+      sequence<uint8> damiao_motor_ld;
+
+      sequence<uint8> damiao_motor_lf;
+
+      @verbatim (language="comment", text=
+        "dji")
+      int16 wheel_current_rd;
+
+      int16 wheel_current_ld;
+
+      int16 wheel_current_rf;
+
+      int16 wheel_current_lf;
+
+      uint8 nuc_alive;
+    };
+  };
+};

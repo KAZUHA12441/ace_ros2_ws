@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rm_interfaces/msg/ChassisState.msg
+// generated code does not contain a copyright notice
+
+
+module rm_interfaces {
+  module msg {
+    struct ChassisState {
+      sequence<uint8> wheel_rd;
+
+      sequence<uint8> wheel_rf;
+
+      sequence<uint8> wheel_lf;
+
+      sequence<uint8> wheel_ld;
+
+      sequence<uint8> steer_rd;
+
+      sequence<uint8> steer_rf;
+
+      sequence<uint8> steer_lf;
+
+      sequence<uint8> steer_ld;
+
+      sequence<uint8> structure_state;
+    };
+  };
+};

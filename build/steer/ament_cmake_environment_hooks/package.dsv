@@ -1,0 +1,4 @@
+source;share/steer/local_setup.bash
+source;share/steer/local_setup.dsv
+source;share/steer/local_setup.sh
+source;share/steer/local_setup.zsh

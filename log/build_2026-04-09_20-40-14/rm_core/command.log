@@ -1,0 +1,6 @@
+Invoking command in '/home/kazuha12441/ace_ros2_ws/build/rm_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/kazuha12441/ace_ros2_ws/src/rm_core -DCMAKE_INSTALL_PREFIX=/home/kazuha12441/ace_ros2_ws/install/rm_core
+Invoked command in '/home/kazuha12441/ace_ros2_ws/build/rm_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/kazuha12441/ace_ros2_ws/src/rm_core -DCMAKE_INSTALL_PREFIX=/home/kazuha12441/ace_ros2_ws/install/rm_core
+Invoking command in '/home/kazuha12441/ace_ros2_ws/build/rm_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kazuha12441/ace_ros2_ws/build/rm_core -- -j2 -l2
+Invoked command in '/home/kazuha12441/ace_ros2_ws/build/rm_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kazuha12441/ace_ros2_ws/build/rm_core -- -j2 -l2
+Invoking command in '/home/kazuha12441/ace_ros2_ws/build/rm_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/kazuha12441/ace_ros2_ws/build/rm_core
+Invoked command in '/home/kazuha12441/ace_ros2_ws/build/rm_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/kazuha12441/ace_ros2_ws/build/rm_core

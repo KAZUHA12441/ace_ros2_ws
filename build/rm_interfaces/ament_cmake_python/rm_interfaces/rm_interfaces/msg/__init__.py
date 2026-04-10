@@ -1,0 +1,15 @@
+from rm_interfaces.msg._arm_cmd import ArmCmd  # noqa: F401
+from rm_interfaces.msg._arm_state import ArmState  # noqa: F401
+from rm_interfaces.msg._chassis_cmd import ChassisCmd  # noqa: F401
+from rm_interfaces.msg._chassis_solve import ChassisSolve  # noqa: F401
+from rm_interfaces.msg._chassis_state import ChassisState  # noqa: F401
+from rm_interfaces.msg._eula import Eula  # noqa: F401
+from rm_interfaces.msg._gimbal_cmd import GimbalCmd  # noqa: F401
+from rm_interfaces.msg._gimbal_state import GimbalState  # noqa: F401
+from rm_interfaces.msg._imu import Imu  # noqa: F401
+from rm_interfaces.msg._master_chassis_cmd import MasterChassisCmd  # noqa: F401
+from rm_interfaces.msg._remote_cmd import RemoteCmd  # noqa: F401
+from rm_interfaces.msg._remote_feed_back import RemoteFeedBack  # noqa: F401
+from rm_interfaces.msg._serial_data import SerialData  # noqa: F401
+from rm_interfaces.msg._stretch_cmd import StretchCmd  # noqa: F401
+from rm_interfaces.msg._stretch_state import StretchState  # noqa: F401

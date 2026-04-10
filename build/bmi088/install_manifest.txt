@@ -1,0 +1,15 @@
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/ament_index/resource_index/package_run_dependencies/bmi088
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/ament_index/resource_index/parent_prefix_path/bmi088
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/bmi088/environment/ament_prefix_path.sh
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/bmi088/environment/ament_prefix_path.dsv
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/bmi088/environment/path.sh
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/bmi088/environment/path.dsv
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/bmi088/local_setup.bash
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/bmi088/local_setup.sh
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/bmi088/local_setup.zsh
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/bmi088/local_setup.dsv
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/bmi088/package.dsv
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/ament_index/resource_index/packages/bmi088
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/bmi088/cmake/bmi088Config.cmake
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/bmi088/cmake/bmi088Config-version.cmake
+/home/kazuha12441/ace_ros2_ws/install/bmi088/share/bmi088/package.xml

@@ -1,0 +1,15 @@
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/SerialData.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/ArmState.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/ArmCmd.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/ChassisState.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/ChassisCmd.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/GimbalCmd.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/GimbalState.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/Imu.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/StretchCmd.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/StretchState.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/Eula.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/RemoteCmd.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/RemoteFeedBack.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/MasterChassisCmd.idl
+/home/kazuha12441/ace_ros2_ws/build/rm_interfaces/rosidl_adapter/rm_interfaces:msg/ChassisSolve.idl

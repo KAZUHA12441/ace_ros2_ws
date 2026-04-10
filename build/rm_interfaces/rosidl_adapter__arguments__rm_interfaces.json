@@ -1,0 +1,20 @@
+{
+  "package_name": "rm_interfaces",
+  "non_idl_tuples": [
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/SerialData.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/ArmState.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/ArmCmd.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/ChassisState.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/ChassisCmd.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/GimbalCmd.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/GimbalState.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/Imu.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/StretchCmd.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/StretchState.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/Eula.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/RemoteCmd.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/RemoteFeedBack.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/MasterChassisCmd.msg",
+    "/home/kazuha12441/ace_ros2_ws/src/rm_interfaces:msg/ChassisSolve.msg"
+  ]
+}

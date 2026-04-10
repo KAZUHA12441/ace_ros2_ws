@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rm_interfaces/msg/GimbalState.msg
+// generated code does not contain a copyright notice
+
+
+module rm_interfaces {
+  module msg {
+    struct GimbalState {
+      sequence<uint8> pitch;
+
+      sequence<uint8> yaw;
+
+      sequence<uint8> roll;
+
+      sequence<uint8> image;
+
+      @verbatim (language="comment", text=
+        "多级")
+      sequence<uint8> fire_right_frist;
+
+      sequence<uint8> fire_left_frist;
+
+      sequence<uint8> fire_up_frist;
+
+      sequence<uint8> fire_right_second;
+
+      sequence<uint8> fire_left_second;
+
+      sequence<uint8> fire_up_second;
+
+      sequence<uint8> structure_state;
+    };
+  };
+};
