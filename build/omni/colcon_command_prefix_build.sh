@@ -1,2 +1,2 @@
 # generated from colcon_core/shell/template/command_prefix.sh.em
-. "/home/kazuha12441/ace_ros2_ws/install/rm_interfaces/share/rm_interfaces/package.sh"
+. "/home/kazuha/code/ros/ace_ros2_ws/install/rm_interfaces/share/rm_interfaces/package.sh"
