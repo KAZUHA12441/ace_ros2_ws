@@ -1,4 +1,0 @@
-Invoking command in '/home/kazuha12441/ace_ros2_ws/build/mecanum': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/kazuha12441/ace_ros2_ws/src/solver/chassis/mecanum -DCMAKE_INSTALL_PREFIX=/home/kazuha12441/ace_ros2_ws/install/mecanum
-Invoked command in '/home/kazuha12441/ace_ros2_ws/build/mecanum' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/kazuha12441/ace_ros2_ws/src/solver/chassis/mecanum -DCMAKE_INSTALL_PREFIX=/home/kazuha12441/ace_ros2_ws/install/mecanum
-Invoking command in '/home/kazuha12441/ace_ros2_ws/build/mecanum': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kazuha12441/ace_ros2_ws/build/mecanum -- -j2 -l2
-Invoked command in '/home/kazuha12441/ace_ros2_ws/build/mecanum' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kazuha12441/ace_ros2_ws/build/mecanum -- -j2 -l2

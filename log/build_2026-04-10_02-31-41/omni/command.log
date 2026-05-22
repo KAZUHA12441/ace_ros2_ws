@@ -1,4 +1,0 @@
-Invoking command in '/home/kazuha12441/ace_ros2_ws/build/omni': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kazuha12441/ace_ros2_ws/build/omni -- -j2 -l2
-Invoked command in '/home/kazuha12441/ace_ros2_ws/build/omni' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kazuha12441/ace_ros2_ws/build/omni -- -j2 -l2
-Invoking command in '/home/kazuha12441/ace_ros2_ws/build/omni': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/kazuha12441/ace_ros2_ws/build/omni
-Invoked command in '/home/kazuha12441/ace_ros2_ws/build/omni' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/kazuha12441/ace_ros2_ws/build/omni

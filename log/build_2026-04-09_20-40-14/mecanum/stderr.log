@@ -1,8 +1,0 @@
-In file included from [01m[K/home/kazuha12441/ace_ros2_ws/src/solver/chassis/mecanum/src/mecanum.cpp:1[m[K:
-[01m[K/home/kazuha12441/ace_ros2_ws/src/solver/chassis/mecanum/include/mecanum/mecanum.hpp:5:10:[m[K [01;31m[Kfatal error: [m[Krm_interfaces/msg/imu.hpp: 没有那个文件或目录
-    5 | #include [01;31m[K"rm_interfaces/msg/imu.hpp"[m[K
-      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
-compilation terminated.
-gmake[2]: *** [CMakeFiles/mecanum.dir/build.make:76：CMakeFiles/mecanum.dir/src/mecanum.cpp.o] 错误 1
-gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/mecanum.dir/all] 错误 2
-gmake: *** [Makefile:146：all] 错误 2

@@ -1,2 +1,0 @@
-Invoking command in '/home/kazuha12441/ace_ros2_ws/build/rm_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kazuha12441/ace_ros2_ws/build/rm_interfaces -- -j2 -l2
-Invoked command in '/home/kazuha12441/ace_ros2_ws/build/rm_interfaces' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/kazuha12441/ace_ros2_ws/build/rm_interfaces -- -j2 -l2
